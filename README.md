@@ -4,16 +4,16 @@
 
 </div>
 
-# DSG CMR · Source code you can carry in a PNG
+# DSG CMR · Build a runnable capability from a PNG
 
-**Share the image. Recover the code. Verify the bytes.**  
-**แชร์รูปเดียว กู้ซอร์สได้ ตรวจได้ว่าตรงต้นฉบับ**
+**One PNG. One runnable capability. Decode it, verify it, and run it locally.**  
+**PNG หนึ่งรูป ประกอบเป็นชุดที่รันได้ แกะจากภาพ ตรวจความครบ แล้วสั่งรันในเครื่อง**
 
 [Capability Catalogue · แคตตาล็อก PNG รายฟังก์ชัน](catalog/) — separate offline examples; the R9 download above is unchanged. / ตัวอย่างออฟไลน์แยกชุด ไม่เปลี่ยนไฟล์ดาวน์โหลด R9 ด้านบน
 
 | English | ไทย |
 | --- | --- |
-| **The source code is carried inside the original PNG.** The pixels store a ZIP that can be recovered byte for byte. The PNG does not execute code by itself. | **ซอร์สโค้ดอยู่ใน PNG ต้นฉบับ** ข้อมูลในพิกเซลกู้กลับเป็น ZIP ได้ตรงทุกไบต์ ตัว PNG ไม่ได้รันโค้ดเอง |
+| **The image is the package input.** Its pixels carry the components needed to assemble the local package, including runnable code and test fixtures. A compatible decoder reconstructs it; opening the picture alone does not run anything. | **ใช้ภาพเป็นต้นทางของการประกอบ** พิกเซลบรรจุส่วนประกอบของชุดรัน รวมทั้งโค้ดและข้อมูลทดสอบ ใช้ตัวถอดที่รองรับเพื่อประกอบชุดกลับมา การเปิดดูรูปอย่างเดียวไม่ได้รันโปรแกรม |
 | **Run once, reopen the same result.** A completed local job can be reopened after restarting the process, with the same Job ID and without executing it again. | **รันครั้งเดียว เปิดผลเดิมได้** แม้เริ่มโปรเซสใหม่ ก็เปิดงานที่เสร็จแล้วด้วย Job ID เดิมได้โดยไม่รันซ้ำ |
 
 ## Governed execution, replay, and evidence · การคุมงาน การเปิดผลเดิม และหลักฐาน
@@ -47,11 +47,11 @@ Tap the image next to each description to download that original PNG. These offl
 | **Goal router and local runtime:** select only supported operations, store results and digests, and reopen completed jobs without re-execution. | **ตัวเลือกคำสั่งและตัวรันในเครื่อง:** รับเฉพาะงานที่รองรับ เก็บผลกับแฮช และเปิดงานเดิมโดยไม่รันซ้ำ |
 | **Offline tests:** two test files cover seven cases, including restart readback, changed evidence, and blocked operations. | **ชุดทดสอบออฟไลน์:** สองไฟล์ทดสอบรวมเจ็ดกรณี เช่น เปิดผลหลังรีสตาร์ต ตรวจพบหลักฐานที่ถูกแก้ และบล็อกคำสั่งนอกขอบเขต |
 
-## From image to working source · จากรูปไปถึงซอร์ส
+## From PNG to a runnable package · จากภาพไปถึงชุดที่รันได้
 
 | English | ไทย |
 | --- | --- |
-| **Download → recover → verify.** Save the original PNG, decode it with a **DSGCMR01** tool and check the digest before unpacking. No separate source or ZIP is needed to carry the payload. A screenshot, resized image or JPEG may lose the data. | **โหลดรูป → กู้ ZIP → ตรวจแฮช** บันทึก PNG ต้นฉบับ แล้วใช้ตัวถอด **DSGCMR01** ตรวจแฮชก่อนแตก ZIP โค้ดอยู่ในรูปเดียว ไม่ต้องโหลดซอร์สหรือ ZIP เพิ่ม อย่าแคป ย่อ หรือแปลงเป็น JPEG |
+| **Download → assemble → verify → run.** Save the original PNG, use a **DSGCMR01** decoder to assemble the package, then verify and inspect it before running it locally with the required dependencies. Do not use a screenshot, resized image or JPEG. | **โหลดรูป → ประกอบชุด → ตรวจ → สั่งรัน** ใช้ PNG ต้นฉบับกับตัวถอด **DSGCMR01** เพื่อประกอบชุด ตรวจและอ่านก่อนสั่งรันในเครื่องที่มีส่วนประกอบตามคู่มือ อย่าใช้ภาพแคป รูปย่อ หรือ JPEG |
 
 ## Verification and license · ผลตรวจและสิทธิ์ใช้งาน
 
