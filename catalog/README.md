@@ -1,8 +1,8 @@
 # CMR Capability Catalogue · แคตตาล็อกความสามารถ
 
-**One function per PNG.** Recover and run each capsule independently. These are standalone public offline examples using synthetic data, not plugins installed in R9.
+**One function per PNG.** Use the original image to assemble, verify, and run each capability independently. These are standalone public offline examples using synthetic data, not plugins installed in R9.
 
-**หนึ่งภาพต่อหนึ่งฟังก์ชัน** กู้ซอร์สและทดสอบแต่ละภาพได้แยกกัน ทุกภาพเป็นตัวอย่างออฟไลน์ด้วยข้อมูลสังเคราะห์ ไม่ได้ติดตั้งเพิ่มใน R9
+**หนึ่งภาพต่อหนึ่งฟังก์ชัน** ใช้ภาพต้นฉบับเพื่อประกอบ ตรวจ และสั่งรันแต่ละชุดได้แยกกัน ทุกภาพเป็นตัวอย่างออฟไลน์ด้วยข้อมูลสังเคราะห์ ไม่ได้ติดตั้งเพิ่มใน R9
 
 | Original PNG · ไฟล์ PNG ต้นฉบับ | What it does · คำอธิบาย |
 | --- | --- |
