@@ -9,6 +9,8 @@
 **One PNG. One runnable capability. Decode it, verify it, and run it locally.**  
 **PNG หนึ่งรูป ประกอบเป็นชุดที่รันได้ แกะจากภาพ ตรวจความครบ แล้วสั่งรันในเครื่อง**
 
+**Offline prototype / ต้นแบบออฟไลน์** · This is not a production release or an automatic installer. / ไม่ใช่รุ่น Production และไม่ติดตั้งหรือรันอัตโนมัติ
+
 [Capability Catalogue · แคตตาล็อก PNG รายฟังก์ชัน](catalog/) — separate offline examples. / ตัวอย่างออฟไลน์แยกชุด
 
 | English | ไทย |
@@ -98,8 +100,8 @@ Tap the image next to each description to download that original PNG. These offl
 
 | English | ไทย |
 | --- | --- |
-| **Verified:** 13 files recovered byte for byte, 12/12 manifest checks, and 7/7 offline tests. The PNG signature matched the supplied public key; confirm the key owner independently. Live networking and production readiness are not verified. | **ผลตรวจ:** กู้ตรงต้นฉบับ 13 ไฟล์ ตรวจ manifest ผ่าน 12/12 และเทสต์ออฟไลน์ผ่าน 7/7 ลายเซ็น PNG ตรงกับกุญแจสาธารณะที่ให้มา แต่ต้องยืนยันเจ้าของกุญแจแยกต่างหาก ยังไม่ยืนยันการรันผ่านเครือข่ายจริงหรือความพร้อม Production |
+| **Verified:** 13 files recovered byte for byte, 12/12 manifest checks, and 7/7 offline tests. The embedded ZIP signature verified with the supplied public key; key ownership was not independently established. It does not cover the entire PNG or the added guide. Live networking and production readiness are not verified. | **ผลตรวจ:** กู้ตรงต้นฉบับ 13 ไฟล์ ตรวจ manifest ผ่าน 12/12 และเทสต์ออฟไลน์ผ่าน 7/7 ลายเซ็นของ ZIP ข้างในตรวจผ่านด้วยกุญแจสาธารณะที่ให้มา แต่ยังไม่ได้ยืนยันเจ้าของกุญแจอย่างอิสระ ลายเซ็นไม่ครอบคลุมทั้ง PNG หรือคู่มือที่เพิ่ม ยังไม่ยืนยันการรันผ่านเครือข่ายจริงหรือความพร้อม Production |
 | **Commercial use requires prior written permission.** Personal, educational, and noncommercial research use are permitted under the license terms. CMR is separate from DSG ONE. | **ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษรก่อน** ใช้ส่วนตัว เพื่อการศึกษา และวิจัยที่ไม่ใช่เชิงพาณิชย์ได้ตามเงื่อนไข CMR เป็นคนละโปรเจกต์กับ DSG ONE |
 
-GitHub distributes recoverable PNGs, not loose source files. Versioned archives remain in Zenodo.  
-GitHub แจกเป็นภาพ PNG ที่ประกอบได้ ไม่ลงซอร์สแยกเป็นไฟล์ ชุดเก็บถาวรยังอยู่ใน Zenodo
+GitHub distributes recoverable PNGs, not loose source files. [The Zenodo DOI](https://doi.org/10.5281/zenodo.25504468) identifies the original R9 source snapshot, not the agent-ready PNG or the four R2 capsules.  
+GitHub แจกเป็นภาพ PNG ที่ประกอบได้ ไม่ลงซอร์สแยกเป็นไฟล์ [DOI ใน Zenodo](https://doi.org/10.5281/zenodo.25504468) อ้างอิงซอร์ส R9 ต้นฉบับ ไม่ใช่ไฟล์ PNG รุ่นมีคู่มือหรือภาพ R2 ทั้งสี่
