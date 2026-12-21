@@ -32,12 +32,38 @@ Tap the image next to each description to download that original PNG. These offl
 
 กดรูปข้างคำอธิบายเพื่อโหลด PNG ของฟังก์ชันนั้น ตัวอย่างออฟไลน์เหล่านี้แยกจาก R9 ด้านบน และไม่มี Spacetime
 
-| Original PNG · ไฟล์ PNG ต้นฉบับ | What it does · คำอธิบาย |
+### Z3 / SMT-LIB 2
+
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-Z3-SMT2-R1.png"><img src="catalog/CMR-CAP-Z3-SMT2-R1.png" alt="Z3 / SMT-LIB 2 capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+
+| English | ไทย |
 | --- | --- |
-| <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-Z3-SMT2-R1.png"><img src="catalog/CMR-CAP-Z3-SMT2-R1.png" alt="Z3 / SMT-LIB 2 capsule — download PNG" width="310"><br><strong>Download original PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a> | **Z3 / SMT-LIB 2**<br>Real Z3: authorized case SAT; denied and missing evidence UNSAT.<br>ใช้ Z3 จริง: กรณีอนุญาต SAT กรณีปฏิเสธหรือหลักฐานขาด UNSAT |
-| <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png"><img src="catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png" alt="AIMO Preflight capsule — download PNG" width="310"><br><strong>Download original PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a> | **AIMO Preflight**<br>Synthetic pool input and exact reference ranking passed. Native AIMO not verified.<br>ตรวจข้อมูลตัวอย่างกับอันดับที่คำนวณแบบแม่นตรงผ่าน ยังไม่ยืนยัน Native AIMO |
-| <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-QUBO-R1.png"><img src="catalog/CMR-CAP-QUBO-R1.png" alt="QUBO capsule — download PNG" width="310"><br><strong>Download original PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a> | **QUBO**<br>Classical exhaustive search of all 8 assignments; minimum −3.<br>ลองครบ 8 แบบบนเครื่องปกติ ค่าต่ำสุด −3 ไม่ใช่ควอนตัม |
-| <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-ISING-R1.png"><img src="catalog/CMR-CAP-ISING-R1.png" alt="Ising capsule — download PNG" width="310"><br><strong>Download original PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a> | **Ising**<br>All 8 spin energies match the QUBO representation after exact scaling.<br>พลังงานครบ 8 สถานะตรงกับ QUBO หลังปรับสเกลแบบแม่นตรง ไม่ใช้ QPU |
+| Real Z3: authorized case SAT; denied and missing evidence UNSAT. | ใช้ Z3 จริง: กรณีอนุญาต SAT กรณีปฏิเสธหรือหลักฐานขาด UNSAT |
+
+### AIMO Preflight
+
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png"><img src="catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png" alt="AIMO Preflight capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+
+| English | ไทย |
+| --- | --- |
+| Synthetic pool input and exact reference ranking passed. Native AIMO not verified. | ตรวจข้อมูลตัวอย่างกับอันดับที่คำนวณแบบแม่นตรงผ่าน ยังไม่ยืนยัน Native AIMO |
+
+### QUBO
+
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-QUBO-R1.png"><img src="catalog/CMR-CAP-QUBO-R1.png" alt="QUBO capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+
+| English | ไทย |
+| --- | --- |
+| Classical exhaustive search of all 8 assignments; minimum −3. | ลองครบ 8 แบบบนเครื่องปกติ ค่าต่ำสุด −3 ไม่ใช่ควอนตัม |
+
+### Ising
+
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-ISING-R1.png"><img src="catalog/CMR-CAP-ISING-R1.png" alt="Ising capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+
+| English | ไทย |
+| --- | --- |
+| All 8 spin energies match the QUBO representation after exact scaling. | พลังงานครบ 8 สถานะตรงกับ QUBO หลังปรับสเกลแบบแม่นตรง ไม่ใช้ QPU |
+
 
 ## What the code does · โค้ดข้างในทำอะไร
 
