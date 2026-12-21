@@ -33,6 +33,20 @@
 | [`test_runtime.py`](source/test_runtime.py) · [`test_agent.py`](source/test_agent.py) | Seven offline tests, including restart and same-job readback, evidence tamper detection, and blocked requests. |
 | [`manifest.json`](source/manifest.json) · [`LICENSE.txt`](LICENSE.txt) | File-by-file hashes and terms for noncommercial use. |
 
+### Complete file list: 18 files
+
+The DOI ZIP contains **4 Python implementation files, 2 Python test files, and 12 supporting files**. The table above lists all six Python files. Here are the other twelve:
+
+| In the archive | Contents |
+| --- | --- |
+| `README.md` · [`LICENSE.txt`](LICENSE.txt) · `CITATION.cff` | README, project license, and citation as archived at the pinned source commit. The live GitHub README can be newer. |
+| [`artifacts/CMR-BYBY-R9-SIGNED-BUNDLE.zip`](artifacts/CMR-BYBY-R9-SIGNED-BUNDLE.zip) · [`artifacts/SHA256SUMS.txt`](artifacts/SHA256SUMS.txt) | Original signed bundle and its SHA-256 checksum. |
+| [`source/README.txt`](source/README.txt) · [`source/LICENSE.txt`](source/LICENSE.txt) · [`source/TRUST.txt`](source/TRUST.txt) | Original instructions, license, and trust notes; historical labels are preserved. |
+| [`source/manifest.json`](source/manifest.json) · [`source/network.json`](source/network.json) | File fingerprints and a record of the live network probe that failed with `URLError`; neither is executable code. |
+| [`source/owner-public.pem`](source/owner-public.pem) · [`source/owner-public.raw`](source/owner-public.raw) | The public verification key in two formats. No private signing key is included. |
+
+The signed bundle contains the original source ZIP, its detached signature, the public key, a checksum file, and verification instructions. It does not contain extra runtime code beyond the six Python files above.
+
 ## Try it offline
 
 After reviewing the code, use Python 3.10+ and run from the repository root:
