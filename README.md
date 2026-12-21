@@ -11,6 +11,10 @@
 
 **Offline prototype / ต้นแบบออฟไลน์** · This is not a production release or an automatic installer. / ไม่ใช่รุ่น Production และไม่ติดตั้งหรือรันอัตโนมัติ
 
+**Recommended public download / รุ่นแนะนำสำหรับดาวน์โหลด:** CMR BYBY R9 Agent‑Ready, the standalone offline runtime with its embedded build guide. The four R2 PNGs below are optional, independent offline solver examples. / R9 Agent‑Ready คือรุ่นหลักพร้อมคู่มือในภาพ ส่วน PNG R2 ทั้งสี่เป็นตัวอย่างตัวแก้โจทย์ออฟไลน์แยกชุด
+
+**Spacetime is not included / ไม่แจก Spacetime ผ่านชุดนี้.** No Spacetime implementation, configuration, private runtime, credentials, or access grants are distributed here. Commercial use of these CMR packages requires prior written permission. / ชุดแจกไม่มีซอร์สหรือค่าตั้ง Spacetime ไม่มี Private Runtime ข้อมูลรับรอง หรือสิทธิ์เข้าถึงระบบ การใช้ CMR เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษรก่อน
+
 [Capability Catalogue · แคตตาล็อก PNG รายฟังก์ชัน](catalog/) — separate offline examples. / ตัวอย่างออฟไลน์แยกชุด
 
 | English | ไทย |
