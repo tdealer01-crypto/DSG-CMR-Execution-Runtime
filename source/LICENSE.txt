@@ -1,5 +1,0 @@
-CMR BYBY R8 — Standalone Runtime
-Copyright © 2026 Thanawat Suparongsuwan
-https://dsg.pics
-
-Permission is granted to use, copy and modify the original project code for personal, educational and noncommercial research purposes, provided this notice is retained. Commercial use, including internal business operations, SaaS, commercial integration and commercial redistribution, requires prior written authorization from the applicable rights holder. Commercial licensing inquiries: https://dsg.pics. Third-party components remain subject to their own licenses. No warranty. Rights not expressly granted are reserved.

@@ -16,6 +16,6 @@
 | English | ไทย |
 | --- | --- |
 | Download the original PNG, not a screenshot or preview copy. Use a DSGCMR01 decoder; the recovered ZIP contains instructions, source, the test fixture, license, manifest and evidence. | โหลด PNG ต้นฉบับ ไม่ใช้ภาพแคปหรือรูปพรีวิว ใช้ตัวถอด DSGCMR01 เพื่อกู้ ZIP ข้างในมีคู่มือ ซอร์ส ข้อมูลทดสอบ ใบอนุญาต manifest และหลักฐาน |
-| [SHA-256 checksums](SHA256SUMS.txt) and [test observations](evidence.json): all four restored byte-for-byte and produced the same output in a fresh local process. | [ค่า SHA‑256](SHA256SUMS.txt) และ [ผลทดสอบ](evidence.json): ทั้งสี่ภาพกู้ได้ตรงทุกไบต์ และโปรเซสใหม่ให้ผลตรงเดิม |
+| All four capsules recovered byte for byte and returned the same results in a fresh process. Each capsule carries its own manifest and test observations. | ทั้งสี่ภาพกู้ได้ตรงทุกไบต์ และเปิดโปรเซสใหม่ให้ผลเดิม แต่ละภาพมี manifest และผลทดสอบอยู่ข้างใน |
 | Spacetime runtime, connectors, configuration, credentials, production access, and private AIMO source are **not distributed**. No cloud dispatch, native AIMO run, or quantum hardware is claimed. | **ไม่แจก** Spacetime Runtime, ตัวเชื่อม, การตั้งค่า, ข้อมูลเข้าระบบ, สิทธิ์ Production หรือซอร์ส AIMO ส่วนตัว ไม่ได้สั่งงานคลาวด์ รัน Native AIMO หรือใช้เครื่องควอนตัม |
 | Public examples are for noncommercial use under the included license. The R9 archive and DOI are unchanged. | ตัวอย่างสาธารณะใช้แบบไม่เชิงพาณิชย์ตามใบอนุญาตที่แนบ ไม่ได้แก้ไฟล์ R9 หรือ DOI เดิม |
