@@ -42,7 +42,7 @@
 
 **R2 ใช้ไฟล์ซอร์สจริงเฉพาะส่วนคำนวณออฟไลน์ที่ได้รับอนุมัติ** ทั้งสี่ PNG ประกอบได้ตรงทุกไบต์และรันซ้ำจากโปรเซสใหม่ผ่าน ส่วนตัวรัน Z3 ปรับเฉพาะชื่อ Logic ที่ตัวแปลไม่รองรับ ไม่ได้แก้เงื่อนไขในโมเดล SMT2
 
-These are isolated local packages, not a release of Spacetime, a hosted or native AIMO service, credentials, private configuration, or production infrastructure. The four capsules contain the scoped noncommercial license. The R9 image is unchanged.
+These are isolated local packages, not a release of Spacetime, a hosted or native AIMO service, credentials, private configuration, or production infrastructure. The four capsules contain the scoped noncommercial license. The four R2 capsules are separate from the R9 offline prototype; each has its own payload and scope.
 
 ชุดนี้ไม่รวม Spacetime, ค่าลับ, การตั้งค่าส่วนตัว หรือบริการ Production และไม่ได้รับรอง Hosted/Native AIMO แต่ละภาพมีไลเซนส์ไม่ใช้เชิงพาณิชย์กำกับอยู่ในชุด ไม่ได้เปลี่ยนภาพ R9
 
