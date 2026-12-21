@@ -8,6 +8,8 @@
 
 # CMR BYBY R9
 
+[Capability Catalogue · แคตตาล็อก PNG รายฟังก์ชัน](catalog/) — separate offline examples; the R9 download above is unchanged. / ตัวอย่างออฟไลน์แยกชุด ไม่เปลี่ยนไฟล์ดาวน์โหลด R9 ด้านบน
+
 | English | ไทย |
 | --- | --- |
 | **The source code is carried inside the original PNG.** The pixels store a ZIP that can be recovered byte for byte. The PNG does not execute code by itself. | **ซอร์สโค้ดอยู่ใน PNG ต้นฉบับ** ข้อมูลในพิกเซลกู้กลับเป็น ZIP ได้ตรงทุกไบต์ ตัว PNG ไม่ได้รันโค้ดเอง |
