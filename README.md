@@ -8,38 +8,38 @@
 
 # CMR BYBY R9
 
-**โค้ดทั้งหมดอยู่ใน PNG ต้นฉบับ** ภาพนี้เป็นไฟล์บรรจุซอร์ส: อ่านข้อมูลจากพิกเซลแล้วกู้ ZIP กลับมาได้ตรงทีละไบต์ ไม่ใช่รูปถ่ายของโค้ดและไม่รันโปรแกรมเอง
-
-**จุดขาย:** รันงานในเครื่องครั้งเดียว แล้วเปิดผลเดิมได้แม้ปิดโปรแกรม โดยใช้ Job ID เดิมและไม่รันซ้ำ ถ้างานค้างก่อนบันทึกผล ระบบจะหยุดให้ตรวจแทนการเดาหรือเริ่มใหม่เอง
-
-## Governed execution, replay, and evidence
-
-**บล็อกก่อนลงมือ → รันเฉพาะคำสั่งที่อนุญาต → เก็บหลักฐาน → เปิดผลเดิม**
-
-| ความสามารถ | ขอบเขตที่อยู่ใน R9 |
+| English | ไทย |
 | --- | --- |
-| **Governed Runtime / Execution** | ตรวจชนิดงานและสิทธิ์ที่ต้องมีก่อนลงมือ คำสั่งที่ไม่รองรับจะถูกปฏิเสธ ตัวอย่างเครือข่ายต้องอนุญาตก่อน |
-| **Deterministic Replay** | คีย์และงานเดิมอ่าน Job ID กับผลที่บันทึกไว้กลับมาโดยไม่รันซ้ำ หากงานค้างก่อนบันทึกผล ระบบจะหยุดให้ตรวจแทนการลองใหม่อัตโนมัติ |
-| **Evidence / Proof Verification** | ตรวจ SHA‑256 ของผลและไฟล์ที่กู้จาก PNG และตรวจลายเซ็น Ed25519 ของชุดซอร์สแยกต่างหาก ลายเซ็นไม่ได้รับรองว่ารันงานจริงหรือผลลัพธ์ถูกต้อง |
-| **Durable storage / Archival** | ผลงานเก็บใน SQLite และเปิดอ่านข้ามโปรเซสได้; ชุดซอร์สเก็บอ้างอิงใน Zenodo (DOI 10.5281/zenodo.25504468) ค่า SHA‑256 ใช้ตรวจว่าไบต์ไม่เปลี่ยน ไม่ใช่ที่เก็บข้อมูล |
+| **The source code is carried inside the original PNG.** The pixels store a ZIP that can be recovered byte for byte. The PNG does not execute code by itself. | **ซอร์สโค้ดอยู่ใน PNG ต้นฉบับ** ข้อมูลในพิกเซลกู้กลับเป็น ZIP ได้ตรงทุกไบต์ ตัว PNG ไม่ได้รันโค้ดเอง |
+| **Run once, reopen the same result.** A completed local job can be reopened after restarting the process, with the same Job ID and without executing it again. | **รันครั้งเดียว เปิดผลเดิมได้** แม้เริ่มโปรเซสใหม่ ก็เปิดงานที่เสร็จแล้วด้วย Job ID เดิมได้โดยไม่รันซ้ำ |
 
-**ขอบเขตแยก:** Z3 Solver / SMT‑LIB 2, AIMO, QUBO และ Ising เป็นสายงานวิเคราะห์ข้อจำกัดและเพิ่มประสิทธิภาพ ไม่ได้บรรจุเป็น solver ใน PNG R9 นี้
+## Governed execution, replay, and evidence · การคุมงาน การเปิดผลเดิม และหลักฐาน
 
-## โค้ดข้างในทำอะไร
+| English | ไทย |
+| --- | --- |
+| **Governed execution.** Check the operation before it runs. Unsupported operations are blocked, and the network example requires explicit approval. | **คุมก่อนรัน** ตรวจชนิดงานก่อนลงมือ บล็อกคำสั่งที่ไม่รองรับ และต้องอนุญาตก่อนใช้ตัวอย่างเครือข่าย |
+| **Deterministic replay.** Reopen the saved result with the same job key and operation. If the job stopped before saving a result, stop for review rather than retry automatically. | **เปิดผลเดิมแบบตรวจสอบได้** ใช้คีย์และคำสั่งเดิมเพื่ออ่านผลที่บันทึกไว้ ถ้างานค้างก่อนบันทึกผล ระบบจะหยุดให้ตรวจแทนการลองใหม่เอง |
+| **Evidence verification.** SHA‑256 detects changed bytes. Ed25519 verifies the signed source against a supplied public key; it does not prove the job ran or the result is correct. | **ตรวจหลักฐาน** SHA‑256 ตรวจว่าไบต์เปลี่ยนหรือไม่ ส่วน Ed25519 ตรวจลายเซ็นของซอร์สด้วยกุญแจสาธารณะที่ให้มา ไม่ได้ยืนยันว่ารันงานจริงหรือผลถูกต้อง |
+| **Durable storage and archival.** SQLite retains local results across processes. Zenodo archives the source snapshot under DOI **10.5281/zenodo.25504468**. | **เก็บผลข้ามโปรเซสและเก็บชุดอ้างอิง** SQLite เก็บผลงานในเครื่อง ส่วน Zenodo เก็บซอร์สฉบับอ้างอิงด้วย DOI **10.5281/zenodo.25504468** |
+| **Separate solver work.** Z3/SMT‑LIB 2, AIMO, QUBO, and Ising are not included in the R9 PNG. | **งาน solver แยกต่างหาก** Z3/SMT‑LIB 2, AIMO, QUBO และ Ising ไม่ได้บรรจุใน PNG R9 นี้ |
 
-- **ตัวกู้ไฟล์จาก PNG** อ่านพิกเซลและตรวจค่าแฮชก่อนกู้ ZIP
-- **ตัวตรวจลายเซ็น** ใช้กุญแจสาธารณะที่เชื่อถือได้ตรวจว่าชุดซอร์สตรงกับที่ผู้ลงนามอนุมัติ
-- **ตัวเลือกคำสั่ง** รับเฉพาะงานที่รองรับ ไม่เปิดให้รันคำสั่งตามใจ และต้องได้รับอนุญาตก่อนใช้ตัวอย่างเครือข่าย
-- **ตัวรันงานและเก็บผล** บันทึก Job ID ผลลัพธ์ และค่าแฮชใน SQLite เพื่อเปิดผลเดิมและตรวจความเปลี่ยนแปลง
-- **ชุดทดสอบ 2 ไฟล์** ตรวจ 7 กรณี เช่น เปิดงานเดิมหลังรีสตาร์ต ตรวจพบผลที่ถูกแก้ และปฏิเสธงานนอกขอบเขต
+## What the code does · โค้ดข้างในทำอะไร
 
-## วิธีเอาซอร์สออกมา
+| English | ไทย |
+| --- | --- |
+| **PNG recovery and signature verification:** recover the ZIP from RGB pixels, check its digest, and verify the signature using a trusted public key. | **กู้ไฟล์จาก PNG และตรวจลายเซ็น:** อ่านพิกเซล RGB คืนเป็น ZIP ตรวจแฮช และตรวจลายเซ็นด้วยกุญแจสาธารณะที่เชื่อถือได้ |
+| **Goal router and local runtime:** select only supported operations, store results and digests, and reopen completed jobs without re-execution. | **ตัวเลือกคำสั่งและตัวรันในเครื่อง:** รับเฉพาะงานที่รองรับ เก็บผลกับแฮช และเปิดงานเดิมโดยไม่รันซ้ำ |
+| **Offline tests:** two test files cover seven cases, including restart readback, changed evidence, and blocked operations. | **ชุดทดสอบออฟไลน์:** สองไฟล์ทดสอบรวมเจ็ดกรณี เช่น เปิดผลหลังรีสตาร์ต ตรวจพบหลักฐานที่ถูกแก้ และบล็อกคำสั่งนอกขอบเขต |
 
-กดดาวน์โหลด PNG ต้นฉบับด้านบน แล้วใช้เครื่องมือกู้ไฟล์ที่รองรับ **DSGCMR01** อ่านภาพเป็น ZIP ตรวจแฮชก่อนแตกไฟล์ อย่าใช้รูปที่แคปหน้าจอ รูปย่อ หรือไฟล์แปลงเป็น JPEG เพราะข้อมูลอยู่ในค่าพิกเซลจริง
+## Recover the source · วิธีกู้ซอร์ส
 
-## ผลที่ตรวจแล้ว
+| English | ไทย |
+| --- | --- |
+| Download the original PNG above and use a **DSGCMR01** recovery tool to extract the ZIP. Check the digest before unpacking. Do not use a screenshot, resized preview, or JPEG conversion. | ดาวน์โหลด PNG ต้นฉบับด้านบน ใช้เครื่องมือกู้ไฟล์ที่รองรับ **DSGCMR01** แล้วตรวจแฮชก่อนแตก ZIP อย่าใช้ภาพแคป รูปย่อ หรือไฟล์ JPEG |
 
-กู้ได้ **13 ไฟล์ตรงต้นฉบับ** ตรวจ manifest ผ่าน **12/12** และเทสต์ออฟไลน์ผ่าน **7/7** ลายเซ็น PNG ตรวจผ่านกับกุญแจสาธารณะที่ให้มา แต่ต้องยืนยันเจ้าของกุญแจแยกต่างหาก ผลนี้ไม่รับรองการเชื่อมเครือข่ายจริงหรือความพร้อม Production
+## Verification and license · ผลตรวจและสิทธิ์ใช้งาน
 
-ใช้เพื่อการศึกษา งานส่วนตัว และวิจัยที่ไม่ใช่เชิงพาณิชย์ได้ตามเงื่อนไข **ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษร**  
-อ้างอิงซอร์สฉบับเผยแพร่: DOI **10.5281/zenodo.25504468** · CMR เป็นคนละโปรเจกต์กับ DSG ONE
+| English | ไทย |
+| --- | --- |
+| **Verified:** 13 files recovered byte for byte, 12/12 manifest checks, and 7/7 offline tests. The PNG signature matched the supplied public key; confirm the key owner independently. Live networking and production readiness are not verified. | **ผลตรวจ:** กู้ตรงต้นฉบับ 13 ไฟล์ ตรวจ manifest ผ่าน 12/12 และเทสต์ออฟไลน์ผ่าน 7/7 ลายเซ็น PNG ตรงกับกุญแจสาธารณะที่ให้มา แต่ต้องยืนยันเจ้าของกุญแจแยกต่างหาก ยังไม่ยืนยันการรันผ่านเครือข่ายจริงหรือความพร้อม Production |
+| **Commercial use requires prior written permission.** Personal, educational, and noncommercial research use are permitted under the license terms. CMR is separate from DSG ONE. | **ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษรก่อน** ใช้ส่วนตัว เพื่อการศึกษา และวิจัยที่ไม่ใช่เชิงพาณิชย์ได้ตามเงื่อนไข CMR เป็นคนละโปรเจกต์กับ DSG ONE |
