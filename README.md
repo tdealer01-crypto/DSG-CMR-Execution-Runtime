@@ -16,6 +16,23 @@
 | Inspect the original signed package | [Signed bundle](artifacts/CMR-BYBY-R9-SIGNED-BUNDLE.zip) · [SHA-256](artifacts/SHA256SUMS.txt) |
 | Read the implementation | [Runtime](source/runtime.py) · [Goal router](source/agent.py) · [PNG recovery](source/recover.py) · [Signature verification](source/verify_master.py) |
 
+## Why CMR BYBY?
+
+**Run a local job once. Reopen the same result after restart.** The runtime keeps the job ID and result in SQLite. Repeat a completed request with the same key and operation, and it returns the saved result rather than executing again. If a run was interrupted before a result was saved, it stops for review instead of retrying automatically.
+
+**Carry source in a PNG and recover the exact bytes.** The PNG recovery tool checks the payload's SHA-256 before writing it. A separate Ed25519 verifier checks authenticity against a trusted public key; a checksum alone does not identify who signed it.
+
+### What's inside the ZIP?
+
+| File | What the code does |
+| --- | --- |
+| [`runtime.py`](source/runtime.py) | Stores job IDs, results, and evidence digests in SQLite; checks them on reopen; blocks an automatic retry when the result is unknown. |
+| [`agent.py`](source/agent.py) | Maps two supported goals to fixed operations. Unknown goals are blocked; the network example requires explicit approval. |
+| [`recover.py`](source/recover.py) | Reads the DSGCMR01 payload from RGB pixels and writes the original ZIP only after the payload hash matches. |
+| [`verify_master.py`](source/verify_master.py) | Checks the signed PNG format using a supplied trusted Ed25519 public key. This ZIP contains the verifier, not a master PNG. |
+| [`test_runtime.py`](source/test_runtime.py) · [`test_agent.py`](source/test_agent.py) | Seven offline tests, including restart and same-job readback, evidence tamper detection, and blocked requests. |
+| [`manifest.json`](source/manifest.json) · [`LICENSE.txt`](LICENSE.txt) | File-by-file hashes and terms for noncommercial use. |
+
 ## Try it offline
 
 After reviewing the code, use Python 3.10+ and run from the repository root:
