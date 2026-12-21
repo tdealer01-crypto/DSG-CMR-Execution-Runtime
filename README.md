@@ -34,36 +34,37 @@ Tap the image next to each description to download that original PNG. These offl
 
 ### Z3 / SMT-LIB 2
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-Z3-SMT2-R1.png"><img src="catalog/CMR-CAP-Z3-SMT2-R1.png" alt="Z3 / SMT-LIB 2 capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-Z3-SMT2-R2.png"><img src="catalog/CMR-CAP-Z3-SMT2-R2.png" alt="Z3 / SMT-LIB 2 — original runnable PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
 
 | English | ไทย |
 | --- | --- |
-| Real Z3: authorized case SAT; denied and missing evidence UNSAT. | ใช้ Z3 จริง: กรณีอนุญาต SAT กรณีปฏิเสธหรือหลักฐานขาด UNSAT |
+| Original formal model; real Z3 returned UNSAT for all five forbidden claims, with a SAT positive control. | ใช้โมเดลจริง Z3 ให้ UNSAT 5 กรณีที่ต้องบล็อก และ SAT ในกรณีควบคุมที่อนุญาต |
 
-### AIMO Preflight
+### AIMO Shard Solver
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png"><img src="catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png" alt="AIMO Preflight capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-AIMO-SHARD-R2.png"><img src="catalog/CMR-CAP-AIMO-SHARD-R2.png" alt="AIMO Shard Solver — original runnable PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
 
 | English | ไทย |
 | --- | --- |
-| Synthetic pool input and exact reference ranking passed. Native AIMO not verified. | ตรวจข้อมูลตัวอย่างกับอันดับที่คำนวณแบบแม่นตรงผ่าน ยังไม่ยืนยัน Native AIMO |
+| Original TypeScript shard core; QUBO and Ising golden fixtures pass. Hosted and native services not tested. | ใช้แกน TypeScript จริง ผ่านชุดทดสอบ QUBO และ Ising ไม่อ้างว่าบริการ Hosted หรือ Native ผ่าน |
 
 ### QUBO
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-QUBO-R1.png"><img src="catalog/CMR-CAP-QUBO-R1.png" alt="QUBO capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-QUBO-R2.png"><img src="catalog/CMR-CAP-QUBO-R2.png" alt="QUBO — original runnable PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
 
 | English | ไทย |
 | --- | --- |
-| Classical exhaustive search of all 8 assignments; minimum −3. | ลองครบ 8 แบบบนเครื่องปกติ ค่าต่ำสุด −3 ไม่ใช่ควอนตัม |
+| Original exact-solver path reproduced the expected minimum −3 across 8 assignments. | ใช้แกนเดิมคำนวณครบ 8 แบบ ได้ค่าต่ำสุด −3 ตรงกับชุดทดสอบ |
 
 ### Ising
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-ISING-R1.png"><img src="catalog/CMR-CAP-ISING-R1.png" alt="Ising capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-ISING-R2.png"><img src="catalog/CMR-CAP-ISING-R2.png" alt="Ising — original runnable PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
 
 | English | ไทย |
 | --- | --- |
-| All 8 spin energies match the QUBO representation after exact scaling. | พลังงานครบ 8 สถานะตรงกับ QUBO หลังปรับสเกลแบบแม่นตรง ไม่ใช้ QPU |
+| Original exact-solver path reproduced the expected minimum −8 across 8 spin assignments. | ใช้แกนเดิมคำนวณครบ 8 สถานะ ได้ค่าต่ำสุด −8 ตรงกับชุดทดสอบ |
 
+**Catalogue R2: tested locally from exact-source capsules.** / แคตตาล็อก R2 ทดสอบรันจากภาพด้วยซอร์สจริงแบบออฟไลน์ ไม่รวม Spacetime และไม่เปลี่ยน R9
 
 ## What the code does · โค้ดข้างในทำอะไร
 

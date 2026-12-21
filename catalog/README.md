@@ -1,47 +1,49 @@
-# CMR Capability Catalogue · แคตตาล็อกความสามารถ
+# CMR Capability Catalogue R2 · แคตตาล็อก CMR R2
 
-**One function per PNG.** Use the original image to assemble, verify, and run each capability independently. These are standalone public offline examples using synthetic data, not plugins installed in R9.
+**One PNG, one runnable capability.** Assemble and run each approved offline capsule independently.
 
-**หนึ่งภาพต่อหนึ่งฟังก์ชัน** ใช้ภาพต้นฉบับเพื่อประกอบ ตรวจ และสั่งรันแต่ละชุดได้แยกกัน ทุกภาพเป็นตัวอย่างออฟไลน์ด้วยข้อมูลสังเคราะห์ ไม่ได้ติดตั้งเพิ่มใน R9
+**หนึ่งภาพต่อหนึ่งฟังก์ชัน** ประกอบและรันแต่ละชุดออฟไลน์ได้แยกกัน
 
 ### Z3 / SMT-LIB 2
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-Z3-SMT2-R1.png"><img src="CMR-CAP-Z3-SMT2-R1.png" alt="Z3 / SMT-LIB 2 capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-Z3-SMT2-R2.png"><img src="CMR-CAP-Z3-SMT2-R2.png" alt="Z3 / SMT-LIB 2 — original runnable PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
 
 | English | ไทย |
 | --- | --- |
-| Real Z3: authorized case SAT; denied and missing evidence UNSAT. | ใช้ Z3 จริง: กรณีอนุญาต SAT กรณีปฏิเสธหรือหลักฐานขาด UNSAT |
+| Original formal model; real Z3 returned UNSAT for all five forbidden claims, with a SAT positive control. | ใช้โมเดลจริง Z3 ให้ UNSAT 5 กรณีที่ต้องบล็อก และ SAT ในกรณีควบคุมที่อนุญาต |
 
-### AIMO Preflight
+### AIMO Shard Solver
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png"><img src="CMR-CAP-AIMO-PREFLIGHT-R1.png" alt="AIMO Preflight capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-AIMO-SHARD-R2.png"><img src="CMR-CAP-AIMO-SHARD-R2.png" alt="AIMO Shard Solver — original runnable PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
 
 | English | ไทย |
 | --- | --- |
-| Synthetic pool input and exact reference ranking passed. Native AIMO not verified. | ตรวจข้อมูลตัวอย่างกับอันดับที่คำนวณแบบแม่นตรงผ่าน ยังไม่ยืนยัน Native AIMO |
+| Original TypeScript shard core; QUBO and Ising golden fixtures pass. Hosted and native services not tested. | ใช้แกน TypeScript จริง ผ่านชุดทดสอบ QUBO และ Ising ไม่อ้างว่าบริการ Hosted หรือ Native ผ่าน |
 
 ### QUBO
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-QUBO-R1.png"><img src="CMR-CAP-QUBO-R1.png" alt="QUBO capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-QUBO-R2.png"><img src="CMR-CAP-QUBO-R2.png" alt="QUBO — original runnable PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
 
 | English | ไทย |
 | --- | --- |
-| Classical exhaustive search of all 8 assignments; minimum −3. | ลองครบ 8 แบบบนเครื่องปกติ ค่าต่ำสุด −3 ไม่ใช่ควอนตัม |
+| Original exact-solver path reproduced the expected minimum −3 across 8 assignments. | ใช้แกนเดิมคำนวณครบ 8 แบบ ได้ค่าต่ำสุด −3 ตรงกับชุดทดสอบ |
 
 ### Ising
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-ISING-R1.png"><img src="CMR-CAP-ISING-R1.png" alt="Ising capsule — download PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-ISING-R2.png"><img src="CMR-CAP-ISING-R2.png" alt="Ising — original runnable PNG" width="640"><br><strong>Download PNG to build and run · โหลด PNG ไปประกอบแล้วรัน</strong></a>
 
 | English | ไทย |
 | --- | --- |
-| All 8 spin energies match the QUBO representation after exact scaling. | พลังงานครบ 8 สถานะตรงกับ QUBO หลังปรับสเกลแบบแม่นตรง ไม่ใช้ QPU |
+| Original exact-solver path reproduced the expected minimum −8 across 8 spin assignments. | ใช้แกนเดิมคำนวณครบ 8 สถานะ ได้ค่าต่ำสุด −8 ตรงกับชุดทดสอบ |
 
+## Verified scope · ขอบเขตผลทดสอบ
 
-## Recovery and evidence · กู้ไฟล์และตรวจหลักฐาน
+**R2 uses exact source files from the approved offline computation slice.** Each PNG was decoded, verified byte for byte, and run again in a fresh local process. The Z3 runner normalizes only the unsupported logic declaration; the source SMT2 assertions are unchanged.
 
-| English | ไทย |
-| --- | --- |
-| Download the original PNG, not a screenshot or preview copy. Use a DSGCMR01 decoder; the recovered ZIP contains instructions, source, the test fixture, license, manifest and evidence. | โหลด PNG ต้นฉบับ ไม่ใช้ภาพแคปหรือรูปพรีวิว ใช้ตัวถอด DSGCMR01 เพื่อกู้ ZIP ข้างในมีคู่มือ ซอร์ส ข้อมูลทดสอบ ใบอนุญาต manifest และหลักฐาน |
-| All four capsules recovered byte for byte and returned the same results in a fresh process. Each capsule carries its own manifest and test observations. | ทั้งสี่ภาพกู้ได้ตรงทุกไบต์ และเปิดโปรเซสใหม่ให้ผลเดิม แต่ละภาพมี manifest และผลทดสอบอยู่ข้างใน |
-| Spacetime runtime, connectors, configuration, credentials, production access, and private AIMO source are **not distributed**. No cloud dispatch, native AIMO run, or quantum hardware is claimed. | **ไม่แจก** Spacetime Runtime, ตัวเชื่อม, การตั้งค่า, ข้อมูลเข้าระบบ, สิทธิ์ Production หรือซอร์ส AIMO ส่วนตัว ไม่ได้สั่งงานคลาวด์ รัน Native AIMO หรือใช้เครื่องควอนตัม |
-| Public examples are for noncommercial use under the included license. The R9 archive and DOI are unchanged. | ตัวอย่างสาธารณะใช้แบบไม่เชิงพาณิชย์ตามใบอนุญาตที่แนบ ไม่ได้แก้ไฟล์ R9 หรือ DOI เดิม |
+**R2 ใช้ไฟล์ซอร์สจริงเฉพาะส่วนคำนวณออฟไลน์ที่ได้รับอนุมัติ** ทั้งสี่ PNG ประกอบได้ตรงทุกไบต์และรันซ้ำจากโปรเซสใหม่ผ่าน ส่วนตัวรัน Z3 ปรับเฉพาะชื่อ Logic ที่ตัวแปลไม่รองรับ ไม่ได้แก้เงื่อนไขในโมเดล SMT2
+
+These are isolated local packages, not a release of Spacetime, a hosted or native AIMO service, credentials, private configuration, or production infrastructure. The four capsules contain the scoped noncommercial license. The R9 image is unchanged.
+
+ชุดนี้ไม่รวม Spacetime, ค่าลับ, การตั้งค่าส่วนตัว หรือบริการ Production และไม่ได้รับรอง Hosted/Native AIMO แต่ละภาพมีไลเซนส์ไม่ใช้เชิงพาณิชย์กำกับอยู่ในชุด ไม่ได้เปลี่ยนภาพ R9
+
+Download the original PNG, assemble its ZIP with a DSGCMR01 decoder, and follow the included instructions. Solver capsules use Node 24; the formal checks use Python with an installed libz3.
