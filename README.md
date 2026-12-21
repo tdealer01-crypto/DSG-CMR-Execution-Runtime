@@ -12,4 +12,4 @@ The bundled detached signature verifies against the included public key; trust i
 
 Run the offline suite: `cd source && python -m unittest -v`.
 
-Cite this revision using [CITATION.cff](CITATION.cff). No DOI is claimed until the archive provider confirms registration.
+Cite this revision using [CITATION.cff](CITATION.cff). The archived source snapshot has DOI [10.5281/zenodo.25504468](https://doi.org/10.5281/zenodo.25504468).
