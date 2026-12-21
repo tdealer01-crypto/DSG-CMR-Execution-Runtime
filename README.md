@@ -6,7 +6,17 @@
 
 [![DOI: 10.5281/zenodo.25504468](https://zenodo.org/badge/DOI/10.5281/zenodo.25504468.svg)](https://doi.org/10.5281/zenodo.25504468)
 
-**[Download the archived source ZIP](https://zenodo.org/records/25504468/files/CMR-BYBY-R9-Zenodo-Source.zip?download=1)** · [Browse the source](source/) · [Cite this version](CITATION.cff) · [Terms of use](LICENSE.txt)
+**[Download the R9 PNG →](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png)** · [Recovery guide](#recover-the-source-from-png) · [Source archive DOI](https://doi.org/10.5281/zenodo.25504468) · [Terms of use](LICENSE.txt)
+
+## Recover the source from PNG
+
+1. **Download the original PNG file** from the link above or open the [GitHub file page](artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png) and choose **Download raw file**. Do not take a screenshot, save a resized preview, or convert it to JPEG.
+2. **Check the PNG's [SHA-256](artifacts/PNG-SHA256SUMS.txt)**. Before trusting the signer, confirm the public key independently and use the [signature verifier](source/verify_master.py).
+3. **Use the [recovery tool](source/recover.py)** with Python and Pillow to read the DSGCMR01 pixels and recover the ZIP. The [recovery instructions](source/README.txt) explain the inputs. Open the recovered ZIP to inspect the source before you run anything.
+
+The verified PNG restored the exact 13-file source payload used in the DOI archive. The broader 18-file DOI ZIP also includes citation, licensing and archive metadata and remains available as a fallback.
+
+**ภาษาไทย:** อยากได้โค้ด ให้โหลดไฟล์ PNG ต้นฉบับแล้วกู้ ZIP ออกจากพิกเซล ไม่ใช่แคปหน้าจอหรือเซฟรูปตัวอย่างครับ
 
 ## Start here
 
@@ -64,7 +74,8 @@ The second call reopens the saved local result with the same job ID. This comman
 
 - **Offline tests:** 7/7 passed. Source manifest: 12/12 entries matched.
 - **Signed archive:** the detached signature verifies with the included public key. Confirm the public key independently before trusting the signer's identity.
-- **Not established by this snapshot:** a verified master PNG, a successful live network run, an LLM integration, or production readiness. The signed payload is preserved byte-for-byte, including its historical labels.
+- **PNG download:** pixel recovery matches the source payload byte-for-byte (13 files; manifest 12/12). The embedded signature verifies against the supplied public key. Independent signer identity is not established by that check.
+- **Not established:** a successful live network run, an LLM integration, or production readiness. The signed payload is preserved byte-for-byte, including its historical labels.
 
 ## License and citation
 
