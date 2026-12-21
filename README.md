@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png"><img src="artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png" alt="CMR BYBY R9 original source-capsule PNG" width="260" height="260"><br><strong>Download the original CMR R9 PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a>
+<a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-AGENT-READY.png"><img src="artifacts/CMR-BYBY-R9-AGENT-READY.png" alt="CMR BYBY R9 agent-ready source capsule with embedded guide" width="260" height="260"><br><strong>Download R9 PNG with build guide · โหลด PNG พร้อมคู่มือประกอบ</strong></a>
 
 </div>
 
@@ -9,12 +9,32 @@
 **One PNG. One runnable capability. Decode it, verify it, and run it locally.**  
 **PNG หนึ่งรูป ประกอบเป็นชุดที่รันได้ แกะจากภาพ ตรวจความครบ แล้วสั่งรันในเครื่อง**
 
-[Capability Catalogue · แคตตาล็อก PNG รายฟังก์ชัน](catalog/) — separate offline examples; the R9 download above is unchanged. / ตัวอย่างออฟไลน์แยกชุด ไม่เปลี่ยนไฟล์ดาวน์โหลด R9 ด้านบน
+[Capability Catalogue · แคตตาล็อก PNG รายฟังก์ชัน](catalog/) — separate offline examples. / ตัวอย่างออฟไลน์แยกชุด
 
 | English | ไทย |
 | --- | --- |
 | **The image is the package input.** Its pixels carry the components needed to assemble the local package, including runnable code and test fixtures. A compatible decoder reconstructs it; opening the picture alone does not run anything. | **ใช้ภาพเป็นต้นทางของการประกอบ** พิกเซลบรรจุส่วนประกอบของชุดรัน รวมทั้งโค้ดและข้อมูลทดสอบ ใช้ตัวถอดที่รองรับเพื่อประกอบชุดกลับมา การเปิดดูรูปอย่างเดียวไม่ได้รันโปรแกรม |
 | **Run once, reopen the same result.** A completed local job can be reopened after restarting the process, with the same Job ID and without executing it again. | **รันครั้งเดียว เปิดผลเดิมได้** แม้เริ่มโปรเซสใหม่ ก็เปิดงานที่เสร็จแล้วด้วย Job ID เดิมได้โดยไม่รันซ้ำ |
+
+## Assemble and run from the PNG · ประกอบและรันจาก PNG
+
+[Download the agent-ready PNG](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-AGENT-READY.png) · [ไฟล์ต้นฉบับ R9 / Original signed-payload container](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/artifacts/CMR-BYBY-R9-OFFICIAL-MASTER.png)
+
+| English | ไทย |
+| --- | --- |
+| **1. Download the original file.** Click the image at the top, not a screenshot or social preview. Pass the PNG itself or its raw link to your agent. | **1. โหลดไฟล์จริง** กดรูปด้านบน ไม่ใช้ภาพแคปหรือภาพตัวอย่างจากโซเชียล ส่งไฟล์ PNG หรือ raw link ให้เอเจนต์ได้เลย |
+| **2. Read the embedded guide and assemble.** In PNG iTXt, read `CMR-Agent-Guide` and inspect `CMR-Assembly-Python`. With Python 3.10+ and Pillow, save the latter as `assemble_cmr.py` and run `python assemble_cmr.py CMR-BYBY-R9-AGENT-READY.png cmr-r9` from the folder with both files. This checks the known R9 ZIP digest and restores 13 files without executing them. | **2. อ่านคู่มือและประกอบ** ให้เอเจนต์อ่าน `CMR-Agent-Guide` และตรวจตัวถอด `CMR-Assembly-Python` ใน metadata ของ PNG ใช้ Python 3.10+ และ Pillow บันทึกตัวถอดเป็น `assemble_cmr.py` แล้วใช้คำสั่งข้างซ้าย ระบบจะตรวจแฮช ZIP และประกอบ 13 ไฟล์โดยยังไม่รัน |
+| **3. Test offline.** Inspect the unpacked source, then run `cd cmr-r9` and `python -m unittest -v`. Run `python agent.py ./workspace demo1 "check runtime"` twice from that same folder. Verified locally: 7/7 tests passed and the two processes returned the same Job ID. | **3. ทดสอบออฟไลน์** ตรวจซอร์สก่อน เข้าโฟลเดอร์ `cmr-r9` แล้วใช้คำสั่งเทสต์ข้างซ้าย รันคำสั่งตัวอย่างซ้ำสองครั้งจากโฟลเดอร์เดิม ผลที่ยืนยันในเครื่องทดสอบคือผ่าน 7/7 และได้ Job ID เดิมทั้งสองโปรเซส |
+
+**Agent prompt / ข้อความส่งให้เอเจนต์:** “Download the original bytes, read `CMR-Agent-Guide`, then verify and assemble R9 and run the offline tests in an isolated workspace.” / “ดาวน์โหลดไฟล์ต้นฉบับ อ่าน `CMR-Agent-Guide` ตรวจและประกอบ R9 แล้วทดสอบออฟไลน์ในพื้นที่แยก”
+
+Agent-ready PNG SHA-256: `429a6e2998d34d84b7980d17810cbdd0c7b1947a982d439504c91980b28c129c`. It preserves the R9 pixels, ZIP and embedded signature; **the added guide is not signed**. / พิกเซล ZIP และลายเซ็นของชุดซอร์สเดิมไม่เปลี่ยน **คู่มือที่เพิ่มไม่ได้อยู่ในลายเซ็น**
+
+### Create a capsule · สร้าง PNG แบบเดียวกัน
+
+| English | ไทย |
+| --- | --- |
+| Pack only the files you intend to share into a ZIP. Build the `DSGCMR01` byte stream: 8-byte magic, unsigned 64-bit big-endian ZIP length, 32 raw SHA-256 bytes, then the ZIP. Pad to a suitable RGB canvas size, map the bytes row by row, and save as lossless PNG. If publishing an unsigned capsule, label it unsigned; do not copy the R9 signature. Decode the output and compare every restored byte to the original before sharing. | แพ็กเฉพาะไฟล์ที่ต้องการแจกเป็น ZIP ใส่หัว `DSGCMR01` 8 ไบต์ ตามด้วยความยาว ZIP 8 ไบต์แบบ big-endian ค่า SHA-256 แบบไบต์ 32 ไบต์ แล้วต่อด้วย ZIP เติมให้พอดีกับภาพ RGB จัดเรียงทีละแถวแล้วบันทึกเป็น PNG แบบไม่สูญเสียข้อมูล ชุดใหม่ที่ไม่ได้เซ็นต้องระบุว่าไม่ได้เซ็นและห้ามนำลายเซ็น R9 มาใช้ ตรวจถอดกลับให้ตรงทุกไบต์ก่อนเผยแพร่ |
 
 ## Governed execution, replay, and evidence · การคุมงาน การเปิดผลเดิม และหลักฐาน
 
@@ -74,12 +94,6 @@ Tap the image next to each description to download that original PNG. These offl
 | **Goal router and local runtime:** select only supported operations, store results and digests, and reopen completed jobs without re-execution. | **ตัวเลือกคำสั่งและตัวรันในเครื่อง:** รับเฉพาะงานที่รองรับ เก็บผลกับแฮช และเปิดงานเดิมโดยไม่รันซ้ำ |
 | **Offline tests:** two test files cover seven cases, including restart readback, changed evidence, and blocked operations. | **ชุดทดสอบออฟไลน์:** สองไฟล์ทดสอบรวมเจ็ดกรณี เช่น เปิดผลหลังรีสตาร์ต ตรวจพบหลักฐานที่ถูกแก้ และบล็อกคำสั่งนอกขอบเขต |
 
-## From PNG to a runnable package · จากภาพไปถึงชุดที่รันได้
-
-| English | ไทย |
-| --- | --- |
-| **Download → assemble → verify → run.** Save the original PNG, use a **DSGCMR01** decoder to assemble the package, then verify and inspect it before running it locally with the required dependencies. Do not use a screenshot, resized image or JPEG. | **โหลดรูป → ประกอบชุด → ตรวจ → สั่งรัน** ใช้ PNG ต้นฉบับกับตัวถอด **DSGCMR01** เพื่อประกอบชุด ตรวจและอ่านก่อนสั่งรันในเครื่องที่มีส่วนประกอบตามคู่มือ อย่าใช้ภาพแคป รูปย่อ หรือ JPEG |
-
 ## Verification and license · ผลตรวจและสิทธิ์ใช้งาน
 
 | English | ไทย |
@@ -87,5 +101,5 @@ Tap the image next to each description to download that original PNG. These offl
 | **Verified:** 13 files recovered byte for byte, 12/12 manifest checks, and 7/7 offline tests. The PNG signature matched the supplied public key; confirm the key owner independently. Live networking and production readiness are not verified. | **ผลตรวจ:** กู้ตรงต้นฉบับ 13 ไฟล์ ตรวจ manifest ผ่าน 12/12 และเทสต์ออฟไลน์ผ่าน 7/7 ลายเซ็น PNG ตรงกับกุญแจสาธารณะที่ให้มา แต่ต้องยืนยันเจ้าของกุญแจแยกต่างหาก ยังไม่ยืนยันการรันผ่านเครือข่ายจริงหรือความพร้อม Production |
 | **Commercial use requires prior written permission.** Personal, educational, and noncommercial research use are permitted under the license terms. CMR is separate from DSG ONE. | **ใช้เชิงพาณิชย์ต้องขออนุญาตเป็นลายลักษณ์อักษรก่อน** ใช้ส่วนตัว เพื่อการศึกษา และวิจัยที่ไม่ใช่เชิงพาณิชย์ได้ตามเงื่อนไข CMR เป็นคนละโปรเจกต์กับ DSG ONE |
 
-The GitHub download surface contains only the five recoverable PNGs. README, license and citation are documentation; versioned archives remain in Zenodo.  
-หน้าโหลดบน GitHub มีเฉพาะ PNG ที่กู้ได้ทั้ง 5 รูป ส่วน README ใบอนุญาต และข้อมูลอ้างอิงเป็นเอกสาร ชุดเก็บถาวรแต่ละรุ่นยังอยู่ใน Zenodo
+GitHub distributes recoverable PNGs, not loose source files. Versioned archives remain in Zenodo.  
+GitHub แจกเป็นภาพ PNG ที่ประกอบได้ ไม่ลงซอร์สแยกเป็นไฟล์ ชุดเก็บถาวรยังอยู่ใน Zenodo
