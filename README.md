@@ -25,6 +25,19 @@
 | **Durable storage and archival.** SQLite retains local results across processes. Zenodo archives the source snapshot under DOI **10.5281/zenodo.25504468**. | **เก็บผลข้ามโปรเซสและเก็บชุดอ้างอิง** SQLite เก็บผลงานในเครื่อง ส่วน Zenodo เก็บซอร์สฉบับอ้างอิงด้วย DOI **10.5281/zenodo.25504468** |
 | **Separate solver work.** Z3/SMT‑LIB 2, AIMO, QUBO, and Ising are not included in the R9 PNG. | **งาน solver แยกต่างหาก** Z3/SMT‑LIB 2, AIMO, QUBO และ Ising ไม่ได้บรรจุใน PNG R9 นี้ |
 
+## Capability PNGs · รูปดาวน์โหลดรายฟังก์ชัน
+
+Tap the image next to each description to download that original PNG. These offline capsules are separate from the R9 download above and do not include Spacetime.
+
+กดรูปข้างคำอธิบายเพื่อโหลด PNG ของฟังก์ชันนั้น ตัวอย่างออฟไลน์เหล่านี้แยกจาก R9 ด้านบน และไม่มี Spacetime
+
+| Original PNG · ไฟล์ PNG ต้นฉบับ | What it does · คำอธิบาย |
+| --- | --- |
+| <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-Z3-SMT2-R1.png"><img src="catalog/CMR-CAP-Z3-SMT2-R1.png" alt="Z3 / SMT-LIB 2 capsule — download PNG" width="310"><br><strong>Download original PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a> | **Z3 / SMT-LIB 2**<br>Real Z3: authorized case SAT; denied and missing evidence UNSAT.<br>ใช้ Z3 จริง: กรณีอนุญาต SAT กรณีปฏิเสธหรือหลักฐานขาด UNSAT |
+| <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png"><img src="catalog/CMR-CAP-AIMO-PREFLIGHT-R1.png" alt="AIMO Preflight capsule — download PNG" width="310"><br><strong>Download original PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a> | **AIMO Preflight**<br>Synthetic pool input and exact reference ranking passed. Native AIMO not verified.<br>ตรวจข้อมูลตัวอย่างกับอันดับที่คำนวณแบบแม่นตรงผ่าน ยังไม่ยืนยัน Native AIMO |
+| <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-QUBO-R1.png"><img src="catalog/CMR-CAP-QUBO-R1.png" alt="QUBO capsule — download PNG" width="310"><br><strong>Download original PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a> | **QUBO**<br>Classical exhaustive search of all 8 assignments; minimum −3.<br>ลองครบ 8 แบบบนเครื่องปกติ ค่าต่ำสุด −3 ไม่ใช่ควอนตัม |
+| <a href="https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/raw/refs/heads/main/catalog/CMR-CAP-ISING-R1.png"><img src="catalog/CMR-CAP-ISING-R1.png" alt="Ising capsule — download PNG" width="310"><br><strong>Download original PNG · ดาวน์โหลด PNG ต้นฉบับ</strong></a> | **Ising**<br>All 8 spin energies match the QUBO representation after exact scaling.<br>พลังงานครบ 8 สถานะตรงกับ QUBO หลังปรับสเกลแบบแม่นตรง ไม่ใช้ QPU |
+
 ## What the code does · โค้ดข้างในทำอะไร
 
 | English | ไทย |
