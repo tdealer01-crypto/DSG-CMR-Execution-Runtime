@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you refer to this software snapshot, please cite this version."
+type: software
+title: "CMR BYBY R9 — Standalone Runtime"
+version: "R9-candidate"
+authors:
+  - family-names: Suparongsuwan
+    given-names: Thanawat
+repository-code: https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime
