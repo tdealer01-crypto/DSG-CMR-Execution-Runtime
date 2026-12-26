@@ -109,3 +109,9 @@ Tap the image next to each description to download that original PNG. These offl
 
 GitHub distributes recoverable PNGs, not loose source files. [The Zenodo DOI](https://doi.org/10.5281/zenodo.25504468) identifies the original R9 source snapshot, not the agent-ready PNG or the four R2 capsules.  
 GitHub แจกเป็นภาพ PNG ที่ประกอบได้ ไม่ลงซอร์สแยกเป็นไฟล์ [DOI ใน Zenodo](https://doi.org/10.5281/zenodo.25504468) อ้างอิงซอร์ส R9 ต้นฉบับ ไม่ใช่ไฟล์ PNG รุ่นมีคู่มือหรือภาพ R2 ทั้งสี่
+
+## CMR R3+R4 Agent SDK R1 · Public research edition
+
+[Download the original SDK PNG and read the reproducible test guide](sdk/r3r4-r1/README.md). **Don't take our word for it: run the tests.** It adds bounded local tool calls, persistent Job IDs, and repeat-result retrieval; it does not increase physical CPU/GPU power. Independent review and limitations are included. Noncommercial research use only unless separately authorized; Spacetime is excluded.
+
+[ดาวน์โหลด PNG ต้นฉบับและคู่มือทดสอบเอง](sdk/r3r4-r1/README.md) SDK เพิ่มการเรียกเครื่องมือในเครื่อง การเก็บ Job ID และผลข้ามโปรเซส ไม่ได้เพิ่มกำลัง GPU; ระบุผลตรวจอิสระและข้อจำกัดไว้แล้ว ไม่แจก Spacetime
