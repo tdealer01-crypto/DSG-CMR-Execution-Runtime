@@ -1,0 +1,2039 @@
+{
+  "schema": "CMR-REPEAT-CALL-LOCAL-1",
+  "checked_utc": "2026-12-27T04:26:10.860986+00:00",
+  "source_png_sha256": "5839ea76bdfe7206ef4f5628594ff24c1658a70380ce8f205812bf1e381d2c1f",
+  "fixture": {
+    "mode": "r4",
+    "worker": 137,
+    "scale": 7
+  },
+  "scope": "public isolated CPU SDK MCP JSON-RPC stdio; each call a fresh Node process; local compact adapter hypothetical; no API or bill; no production/security/GPU claims",
+  "cold": {
+    "index": 0,
+    "wall_ms": 13419.894543,
+    "sdk_elapsed_ms": 13351.59614,
+    "kernel_invocations": 1,
+    "cache_hit": false,
+    "record": {
+      "schema": "CMR-AGENT-SDK-1",
+      "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+      "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+      "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+      "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+      "request": {
+        "mode": "r4",
+        "worker": 137,
+        "scale": 7
+      },
+      "result": {
+        "schema": "CMR-R4-SIM-1",
+        "status": "PASS",
+        "backend": "CPU JavaScript",
+        "worker": 137,
+        "scale": 7,
+        "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+        "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+        "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+        "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+        "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+        "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+        "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+        "values": 3499200,
+        "pages": 285,
+        "groups": 291600,
+        "channels": 12,
+        "errors": 0,
+        "arena_bytes": 98304,
+        "ring_arena_bytes": 336,
+        "action_buffer_bytes": 27993600,
+        "goal": {
+          "target": [
+            -42,
+            -35,
+            -28,
+            -21,
+            -14,
+            -7,
+            7,
+            14,
+            21,
+            28,
+            35,
+            42
+          ],
+          "action": [
+            -91,
+            0,
+            0,
+            0,
+            0,
+            -7,
+            7,
+            0,
+            0,
+            0,
+            0,
+            91
+          ],
+          "recovered": [
+            -42,
+            -35,
+            -28,
+            -21,
+            -14,
+            -7,
+            7,
+            14,
+            21,
+            28,
+            35,
+            42
+          ],
+          "status": "PASS"
+        },
+        "layer_stats": [
+          {
+            "count": 291600,
+            "sum_abs_action": 743065901011736,
+            "max_abs_action": 5365374271
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365411522576384,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365467357151232,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365475947085824,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365450177282048,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365458768662098,
+            "max_abs_action": 4294967303
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365398639120150,
+            "max_abs_action": 4294967303
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365463062183936,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365441587347456,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365463062183936,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365467357151232,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 743018656371480,
+            "max_abs_action": 5365374271
+          }
+        ],
+        "hardware_energy": "NOT_MEASURED",
+        "gpu": "NOT_RUN",
+        "full_pool": "NOT_ALLOCATED",
+        "production": "NOT_VERIFIED",
+        "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+      },
+      "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+    },
+    "raw": "{\"cache_hit\":false,\"kernel_invocations\":1,\"kernel_elapsed_ms\":13347.602511,\"elapsed_ms\":13351.59614,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+    "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":1,\"cache_hit\":false,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+    "full_bytes": 2705,
+    "compact_bytes": 490
+  },
+  "replays": [
+    {
+      "index": 1,
+      "wall_ms": 58.099831,
+      "sdk_elapsed_ms": 0.1469809999999967,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.1469809999999967,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2678,
+      "compact_bytes": 489
+    },
+    {
+      "index": 2,
+      "wall_ms": 58.433994,
+      "sdk_elapsed_ms": 0.12220399999999643,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.12220399999999643,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2679,
+      "compact_bytes": 489
+    },
+    {
+      "index": 3,
+      "wall_ms": 77.079392,
+      "sdk_elapsed_ms": 0.19913999999999987,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.19913999999999987,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2679,
+      "compact_bytes": 489
+    },
+    {
+      "index": 4,
+      "wall_ms": 83.219194,
+      "sdk_elapsed_ms": 0.13250899999999888,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.13250899999999888,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2679,
+      "compact_bytes": 489
+    },
+    {
+      "index": 5,
+      "wall_ms": 60.537369,
+      "sdk_elapsed_ms": 0.1235849999999985,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.1235849999999985,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2678,
+      "compact_bytes": 489
+    },
+    {
+      "index": 6,
+      "wall_ms": 68.698698,
+      "sdk_elapsed_ms": 0.12083200000000005,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.12083200000000005,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2679,
+      "compact_bytes": 489
+    },
+    {
+      "index": 7,
+      "wall_ms": 60.188033,
+      "sdk_elapsed_ms": 0.1714680000000044,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.1714680000000044,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2678,
+      "compact_bytes": 489
+    },
+    {
+      "index": 8,
+      "wall_ms": 58.035565,
+      "sdk_elapsed_ms": 0.13449299999999909,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.13449299999999909,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2679,
+      "compact_bytes": 489
+    },
+    {
+      "index": 9,
+      "wall_ms": 55.926151,
+      "sdk_elapsed_ms": 0.118228000000002,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.118228000000002,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2677,
+      "compact_bytes": 489
+    },
+    {
+      "index": 10,
+      "wall_ms": 56.414837,
+      "sdk_elapsed_ms": 0.13623499999999922,
+      "kernel_invocations": 0,
+      "cache_hit": true,
+      "record": {
+        "schema": "CMR-AGENT-SDK-1",
+        "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+        "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+        "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+        "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+        "request": {
+          "mode": "r4",
+          "worker": 137,
+          "scale": 7
+        },
+        "result": {
+          "schema": "CMR-R4-SIM-1",
+          "status": "PASS",
+          "backend": "CPU JavaScript",
+          "worker": 137,
+          "scale": 7,
+          "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+          "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+          "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+          "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+          "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+          "values": 3499200,
+          "pages": 285,
+          "groups": 291600,
+          "channels": 12,
+          "errors": 0,
+          "arena_bytes": 98304,
+          "ring_arena_bytes": 336,
+          "action_buffer_bytes": 27993600,
+          "goal": {
+            "target": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "action": [
+              -91,
+              0,
+              0,
+              0,
+              0,
+              -7,
+              7,
+              0,
+              0,
+              0,
+              0,
+              91
+            ],
+            "recovered": [
+              -42,
+              -35,
+              -28,
+              -21,
+              -14,
+              -7,
+              7,
+              14,
+              21,
+              28,
+              35,
+              42
+            ],
+            "status": "PASS"
+          },
+          "layer_stats": [
+            {
+              "count": 291600,
+              "sum_abs_action": 743065901011736,
+              "max_abs_action": 5365374271
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365411522576384,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365475947085824,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365450177282048,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365458768662098,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365398639120150,
+              "max_abs_action": 4294967303
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365441587347456,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365463062183936,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 365467357151232,
+              "max_abs_action": 4294967296
+            },
+            {
+              "count": 291600,
+              "sum_abs_action": 743018656371480,
+              "max_abs_action": 5365374271
+            }
+          ],
+          "hardware_energy": "NOT_MEASURED",
+          "gpu": "NOT_RUN",
+          "full_pool": "NOT_ALLOCATED",
+          "production": "NOT_VERIFIED",
+          "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+        },
+        "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+      },
+      "raw": "{\"cache_hit\":true,\"kernel_invocations\":0,\"elapsed_ms\":0.13623499999999922,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+      "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+      "full_bytes": 2679,
+      "compact_bytes": 489
+    }
+  ],
+  "exact_receipt_lookup": {
+    "index": 11,
+    "wall_ms": 60.925814,
+    "sdk_elapsed_ms": null,
+    "kernel_invocations": 0,
+    "cache_hit": null,
+    "record": {
+      "schema": "CMR-AGENT-SDK-1",
+      "sdk_version": "CMR-R3R4-Agent-SDK/1.0",
+      "source_sha256": "7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c",
+      "rom_sha256": "7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3",
+      "job_id": "e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e",
+      "request": {
+        "mode": "r4",
+        "worker": 137,
+        "scale": 7
+      },
+      "result": {
+        "schema": "CMR-R4-SIM-1",
+        "status": "PASS",
+        "backend": "CPU JavaScript",
+        "worker": 137,
+        "scale": 7,
+        "job_id": "105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f",
+        "source_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+        "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+        "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+        "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+        "replay_output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+        "replay_action_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+        "values": 3499200,
+        "pages": 285,
+        "groups": 291600,
+        "channels": 12,
+        "errors": 0,
+        "arena_bytes": 98304,
+        "ring_arena_bytes": 336,
+        "action_buffer_bytes": 27993600,
+        "goal": {
+          "target": [
+            -42,
+            -35,
+            -28,
+            -21,
+            -14,
+            -7,
+            7,
+            14,
+            21,
+            28,
+            35,
+            42
+          ],
+          "action": [
+            -91,
+            0,
+            0,
+            0,
+            0,
+            -7,
+            7,
+            0,
+            0,
+            0,
+            0,
+            91
+          ],
+          "recovered": [
+            -42,
+            -35,
+            -28,
+            -21,
+            -14,
+            -7,
+            7,
+            14,
+            21,
+            28,
+            35,
+            42
+          ],
+          "status": "PASS"
+        },
+        "layer_stats": [
+          {
+            "count": 291600,
+            "sum_abs_action": 743065901011736,
+            "max_abs_action": 5365374271
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365411522576384,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365467357151232,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365475947085824,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365450177282048,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365458768662098,
+            "max_abs_action": 4294967303
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365398639120150,
+            "max_abs_action": 4294967303
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365463062183936,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365441587347456,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365463062183936,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 365467357151232,
+            "max_abs_action": 4294967296
+          },
+          {
+            "count": 291600,
+            "sum_abs_action": 743018656371480,
+            "max_abs_action": 5365374271
+          }
+        ],
+        "hardware_energy": "NOT_MEASURED",
+        "gpu": "NOT_RUN",
+        "full_pool": "NOT_ALLOCATED",
+        "production": "NOT_VERIFIED",
+        "evidence_sha256": "4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f"
+      },
+      "integrity_sha256": "28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52"
+    },
+    "raw": "{\"kernel_invocations\":0,\"record\":{\"schema\":\"CMR-AGENT-SDK-1\",\"sdk_version\":\"CMR-R3R4-Agent-SDK/1.0\",\"source_sha256\":\"7f7b4e96915ac72eb246f8ca8576b2d09c2f1da132105dc305ecfa41b1e5a88c\",\"rom_sha256\":\"7972a58699c65ec3ddf337a5bf535dca0043e7dd724187c74ed1dfd1985be6d3\",\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"result\":{\"schema\":\"CMR-R4-SIM-1\",\"status\":\"PASS\",\"backend\":\"CPU JavaScript\",\"worker\":137,\"scale\":7,\"job_id\":\"105ddfdf3d3ad8619b788265c334ba67fce7fc880f7684faef9f0699d9521f0f\",\"source_sha256\":\"470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c\",\"original_png_sha256\":\"50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b\",\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"action_f64le_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"replay_output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"replay_action_sha256\":\"d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351\",\"values\":3499200,\"pages\":285,\"groups\":291600,\"channels\":12,\"errors\":0,\"arena_bytes\":98304,\"ring_arena_bytes\":336,\"action_buffer_bytes\":27993600,\"goal\":{\"target\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"action\":[-91,0,0,0,0,-7,7,0,0,0,0,91],\"recovered\":[-42,-35,-28,-21,-14,-7,7,14,21,28,35,42],\"status\":\"PASS\"},\"layer_stats\":[{\"count\":291600,\"sum_abs_action\":743065901011736,\"max_abs_action\":5365374271},{\"count\":291600,\"sum_abs_action\":365411522576384,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365475947085824,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365450177282048,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365458768662098,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365398639120150,\"max_abs_action\":4294967303},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365441587347456,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365463062183936,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":365467357151232,\"max_abs_action\":4294967296},{\"count\":291600,\"sum_abs_action\":743018656371480,\"max_abs_action\":5365374271}],\"hardware_energy\":\"NOT_MEASURED\",\"gpu\":\"NOT_RUN\",\"full_pool\":\"NOT_ALLOCATED\",\"production\":\"NOT_VERIFIED\",\"evidence_sha256\":\"4f008cef769d4a78a51863307b5e289e834f7d79991595569ad2b66729bd595f\"},\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\"}}",
+    "compact": "{\"job_id\":\"e385e77a9167aec136a4ca7cf7a9912cc747f584f8327cc6977b3efaa00c0b2e\",\"request\":{\"mode\":\"r4\",\"worker\":137,\"scale\":7},\"status\":\"PASS\",\"values\":3499200,\"errors\":0,\"output_sha256\":\"946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7\",\"integrity_sha256\":\"28a6d5be480c74b848869b48fcb2c752a98dbbab8d334bb576fcdf7b1b62ea52\",\"kernel_invocations\":0,\"cache_hit\":true,\"backend\":\"CPU JavaScript\",\"gpu\":\"NOT_RUN\",\"production\":\"NOT_VERIFIED\",\"full_record_available_via\":\"cmr_replay\"}",
+    "full_bytes": 2629,
+    "compact_bytes": 489
+  },
+  "independent_numpy": {
+    "status": "PASS",
+    "scope": "independent NumPy verifier, no identical detailed SDK evidence generation",
+    "numpy": "2.3.5",
+    "worker": 137,
+    "scale": 7,
+    "elapsed_ms": 417.0989189997272,
+    "repeat_exact": true,
+    "raw_sha256": "470d1ba942c854276a6b85ac39de13b1ae14ceb0b8fbb30440b9ed62155d5d3c",
+    "original_png_sha256": "50584d9efd248180e9379111ffa0998ed8193ad53bdc283cd80a4587fb2ffc5b",
+    "output_sha256": "946520937a7e282b7490494b727334d6c9f92343eaa16e29816d3f85bcba9da7",
+    "action_f64le_sha256": "d794cbfbd4ebf974c3835d07fae7bfb9ef7914002c25618c3b9ab9ad4c8d9351",
+    "values": 3499200,
+    "groups": 291600,
+    "reverse_errors": 0
+  },
+  "summary": {
+    "cold_kernel_invocations": 1,
+    "repeat_calls": 10,
+    "repeat_new_kernel_invocations": 0,
+    "exact_receipt_matches": 10,
+    "median_sdk_replay_ms": 0.13350099999999898,
+    "min_sdk_replay_ms": 0.118228000000002,
+    "max_sdk_replay_ms": 0.19913999999999987,
+    "median_end_to_end_replay_ms": 59.3110135,
+    "cold_end_to_end_ms": 13419.894543,
+    "full_total_bytes": 29490,
+    "compact_total_bytes": 5380,
+    "independent_digests_match": true
+  },
+  "token_counts": {
+    "gpt-4o": {
+      "encoding": "o200k_base",
+      "full_per_call": [
+        1074,
+        1067,
+        1067,
+        1067,
+        1067,
+        1067,
+        1067,
+        1067,
+        1067,
+        1066,
+        1067
+      ],
+      "compact_per_call": [
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195
+      ],
+      "total_full": 11743,
+      "total_compact": 2145,
+      "payload_savings_pct": 81.73
+    },
+    "gpt-4.1": {
+      "encoding": "o200k_base",
+      "full_per_call": [
+        1074,
+        1067,
+        1067,
+        1067,
+        1067,
+        1067,
+        1067,
+        1067,
+        1067,
+        1066,
+        1067
+      ],
+      "compact_per_call": [
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195,
+        195
+      ],
+      "total_full": 11743,
+      "total_compact": 2145,
+      "payload_savings_pct": 81.73
+    },
+    "gpt-4-turbo": {
+      "encoding": "cl100k_base",
+      "full_per_call": [
+        1062,
+        1055,
+        1055,
+        1055,
+        1055,
+        1055,
+        1055,
+        1055,
+        1055,
+        1054,
+        1055
+      ],
+      "compact_per_call": [
+        193,
+        193,
+        193,
+        193,
+        193,
+        193,
+        193,
+        193,
+        193,
+        193,
+        193
+      ],
+      "total_full": 11611,
+      "total_compact": 2123,
+      "payload_savings_pct": 81.72
+    }
+  },
+  "tokenizer_version": "0.12.0",
+  "acceptance_field_match_all_11": true
+}
