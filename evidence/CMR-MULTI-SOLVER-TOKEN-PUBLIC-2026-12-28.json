@@ -1,0 +1,1851 @@
+{
+  "schema": "CMR-PUBLIC-MULTI-SOLVER-TOKEN-EVIDENCE-1",
+  "checked_utc": "2026-12-28T01:10:18.612081+00:00",
+  "token_encoding": "o200k_base",
+  "tiktoken_version": "0.12.0",
+  "method": "Local original public solver execution on synthetic fixtures. Canonical sorted minified JSON, UTF-8. Compact projection retains witnesses/status and SHA-256 for locally resolvable complete record; SHA and exact byte readback checked. No LLM/API calls or charges measured.",
+  "source": {
+    "repo": "https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime",
+    "commit": "3c495d248e6ecfa81e96c36afee0a7a2bd90cd94",
+    "files": {
+      "CMR-CAP-Z3-SMT2-R2.png": "9311e42e24f1475fedaae599f894961249be4cf67312dcdd5407d2299a2bc88b",
+      "CMR-CAP-QUBO-R2.png": "3bf825fdbc3f51ed6455c80858e776a79fbc8fb0c7d11b92435d03193971c9aa",
+      "CMR-CAP-AIMO-SHARD-R2.png": "c0bccc7b703753cd9104dfe05762f2c380cba089baf292caae9f43653d2245f6",
+      "CMR-CAP-ISING-R2.png": "6a3a0435e29bd780ecaca51406d79647ab6db16ca360dd12cab23501d59dd949",
+      "dsg-claim-gate-invariants.smt2": "719ad770f89cff7b6c5bd81cb366f64515b7ce2b281a7cc5a2f67ff38daaeca8"
+    }
+  },
+  "public_native_results": [
+    {
+      "workload": "QUBO",
+      "scope": "original TypeScript exact solver native response (single complete shard for QUBO/Ising, two partitions each for AIMO QUBO+Ising)",
+      "full_payload_tokens": 1289,
+      "compact_payload_tokens": 269,
+      "delta_tokens": 1020,
+      "reduction_pct": 79.13,
+      "full_sha256": "7210d13fdadfaadd01217981ff085b4cde8fcc1e338d634f1d756b180051b822",
+      "full_payload": {
+        "results": [
+          {
+            "ok": true,
+            "status": "PASS",
+            "shardId": "qa-shard-0",
+            "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+            "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+            "searchedAssignments": 8,
+            "searchComplete": true,
+            "wholeSpaceSearched": true,
+            "candidates": [
+              {
+                "answer": "{\"kind\":\"qubo-v1\",\"assignmentIndex\":\"1\",\"variableCount\":3,\"energy\":\"-3\",\"bits\":[1,0,0]}",
+                "proof": "Exact qubo-v1 witness: assignment 1 has integer energy -3.",
+                "witness": {
+                  "kind": "qubo-v1",
+                  "assignmentIndex": "1",
+                  "variableCount": 3,
+                  "energy": "-3",
+                  "bits": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "scoreHint": 3,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact QUBO minimum",
+                    "problem": {
+                      "problemId": "golden: exact QUBO minimum",
+                      "statement": "golden: exact QUBO minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "qubo-v1",
+                          "variableCount": 3,
+                          "linear": [
+                            {
+                              "i": 0,
+                              "weight": -3
+                            },
+                            {
+                              "i": 1,
+                              "weight": -2
+                            },
+                            {
+                              "i": 2,
+                              "weight": 5
+                            }
+                          ],
+                          "quadratic": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 4
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -6
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                    "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+                    "encoding": {
+                      "kind": "qubo-v1",
+                      "variableCount": 3,
+                      "linear": [
+                        {
+                          "i": 0,
+                          "weight": -3
+                        },
+                        {
+                          "i": 1,
+                          "weight": -2
+                        },
+                        {
+                          "i": 2,
+                          "weight": 5
+                        }
+                      ],
+                      "quadratic": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 4
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -6
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "qubo-v1",
+                      "assignmentIndex": "1",
+                      "variableCount": 3,
+                      "energy": "-3",
+                      "bits": [
+                        1,
+                        0,
+                        0
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                      "encodingHash": "950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "1"
+                }
+              },
+              {
+                "answer": "{\"kind\":\"qubo-v1\",\"assignmentIndex\":\"6\",\"variableCount\":3,\"energy\":\"-3\",\"bits\":[0,1,1]}",
+                "proof": "Exact qubo-v1 witness: assignment 6 has integer energy -3.",
+                "witness": {
+                  "kind": "qubo-v1",
+                  "assignmentIndex": "6",
+                  "variableCount": 3,
+                  "energy": "-3",
+                  "bits": [
+                    0,
+                    1,
+                    1
+                  ]
+                },
+                "scoreHint": 3,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact QUBO minimum",
+                    "problem": {
+                      "problemId": "golden: exact QUBO minimum",
+                      "statement": "golden: exact QUBO minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "qubo-v1",
+                          "variableCount": 3,
+                          "linear": [
+                            {
+                              "i": 0,
+                              "weight": -3
+                            },
+                            {
+                              "i": 1,
+                              "weight": -2
+                            },
+                            {
+                              "i": 2,
+                              "weight": 5
+                            }
+                          ],
+                          "quadratic": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 4
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -6
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                    "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+                    "encoding": {
+                      "kind": "qubo-v1",
+                      "variableCount": 3,
+                      "linear": [
+                        {
+                          "i": 0,
+                          "weight": -3
+                        },
+                        {
+                          "i": 1,
+                          "weight": -2
+                        },
+                        {
+                          "i": 2,
+                          "weight": 5
+                        }
+                      ],
+                      "quadratic": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 4
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -6
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "qubo-v1",
+                      "assignmentIndex": "6",
+                      "variableCount": 3,
+                      "energy": "-3",
+                      "bits": [
+                        0,
+                        1,
+                        1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                      "encodingHash": "950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "6"
+                }
+              }
+            ],
+            "replayHash": "sha256:b11096cc84d08840fcdc27bb6cc6a1a45418fab1888a05aa2eb4a0bafe4009f0"
+          }
+        ]
+      },
+      "compact_payload": {
+        "full_sha256": "7210d13fdadfaadd01217981ff085b4cde8fcc1e338d634f1d756b180051b822",
+        "results": [
+          {
+            "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+            "ok": true,
+            "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+            "replayHash": "sha256:b11096cc84d08840fcdc27bb6cc6a1a45418fab1888a05aa2eb4a0bafe4009f0",
+            "searchComplete": true,
+            "searchedAssignments": 8,
+            "shardId": "qa-shard-0",
+            "status": "PASS",
+            "wholeSpaceSearched": true,
+            "witnesses": [
+              {
+                "assignmentIndex": "1",
+                "bits": [
+                  1,
+                  0,
+                  0
+                ],
+                "energy": "-3",
+                "kind": "qubo-v1",
+                "variableCount": 3
+              },
+              {
+                "assignmentIndex": "6",
+                "bits": [
+                  0,
+                  1,
+                  1
+                ],
+                "energy": "-3",
+                "kind": "qubo-v1",
+                "variableCount": 3
+              }
+            ]
+          }
+        ]
+      },
+      "checks": {
+        "minimums": [
+          {
+            "mode": "qubo",
+            "energy": "-3",
+            "index": "1"
+          }
+        ],
+        "repeat_exact": 10,
+        "records": 1,
+        "source_manifest_verified": true
+      }
+    },
+    {
+      "workload": "ISING",
+      "scope": "original TypeScript exact solver native response (single complete shard for QUBO/Ising, two partitions each for AIMO QUBO+Ising)",
+      "full_payload_tokens": 1288,
+      "compact_payload_tokens": 284,
+      "delta_tokens": 1004,
+      "reduction_pct": 77.95,
+      "full_sha256": "70e66565a09e9c70bbe01e93a7822125b1adc375e7312fc03cd52f8945781bd2",
+      "full_payload": {
+        "results": [
+          {
+            "ok": true,
+            "status": "PASS",
+            "shardId": "qa-shard-0",
+            "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+            "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+            "searchedAssignments": 8,
+            "searchComplete": true,
+            "wholeSpaceSearched": true,
+            "candidates": [
+              {
+                "answer": "{\"kind\":\"ising-v1\",\"assignmentIndex\":\"6\",\"variableCount\":3,\"energy\":\"-8\",\"spins\":[-1,1,1]}",
+                "proof": "Exact ising-v1 witness: assignment 6 has integer energy -8.",
+                "witness": {
+                  "kind": "ising-v1",
+                  "assignmentIndex": "6",
+                  "variableCount": 3,
+                  "energy": "-8",
+                  "spins": [
+                    -1,
+                    1,
+                    1
+                  ]
+                },
+                "scoreHint": 8,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact Ising minimum",
+                    "problem": {
+                      "problemId": "golden: exact Ising minimum",
+                      "statement": "golden: exact Ising minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "ising-v1",
+                          "variableCount": 3,
+                          "h": [
+                            {
+                              "i": 0,
+                              "weight": 2
+                            },
+                            {
+                              "i": 1,
+                              "weight": -1
+                            }
+                          ],
+                          "j": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 3
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -2
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                    "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+                    "encoding": {
+                      "kind": "ising-v1",
+                      "variableCount": 3,
+                      "h": [
+                        {
+                          "i": 0,
+                          "weight": 2
+                        },
+                        {
+                          "i": 1,
+                          "weight": -1
+                        }
+                      ],
+                      "j": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 3
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -2
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "ising-v1",
+                      "assignmentIndex": "6",
+                      "variableCount": 3,
+                      "energy": "-8",
+                      "spins": [
+                        -1,
+                        1,
+                        1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                      "encodingHash": "9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "6"
+                }
+              },
+              {
+                "answer": "{\"kind\":\"ising-v1\",\"assignmentIndex\":\"2\",\"variableCount\":3,\"energy\":\"-4\",\"spins\":[-1,1,-1]}",
+                "proof": "Exact ising-v1 witness: assignment 2 has integer energy -4.",
+                "witness": {
+                  "kind": "ising-v1",
+                  "assignmentIndex": "2",
+                  "variableCount": 3,
+                  "energy": "-4",
+                  "spins": [
+                    -1,
+                    1,
+                    -1
+                  ]
+                },
+                "scoreHint": 4,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact Ising minimum",
+                    "problem": {
+                      "problemId": "golden: exact Ising minimum",
+                      "statement": "golden: exact Ising minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "ising-v1",
+                          "variableCount": 3,
+                          "h": [
+                            {
+                              "i": 0,
+                              "weight": 2
+                            },
+                            {
+                              "i": 1,
+                              "weight": -1
+                            }
+                          ],
+                          "j": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 3
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -2
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                    "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+                    "encoding": {
+                      "kind": "ising-v1",
+                      "variableCount": 3,
+                      "h": [
+                        {
+                          "i": 0,
+                          "weight": 2
+                        },
+                        {
+                          "i": 1,
+                          "weight": -1
+                        }
+                      ],
+                      "j": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 3
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -2
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "ising-v1",
+                      "assignmentIndex": "2",
+                      "variableCount": 3,
+                      "energy": "-4",
+                      "spins": [
+                        -1,
+                        1,
+                        -1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                      "encodingHash": "9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "2"
+                }
+              }
+            ],
+            "replayHash": "sha256:da1969d9a091a7f567d93cf235fd6b05d519c91c956dde5ebec69a7b0e5f24bd"
+          }
+        ]
+      },
+      "compact_payload": {
+        "full_sha256": "70e66565a09e9c70bbe01e93a7822125b1adc375e7312fc03cd52f8945781bd2",
+        "results": [
+          {
+            "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+            "ok": true,
+            "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+            "replayHash": "sha256:da1969d9a091a7f567d93cf235fd6b05d519c91c956dde5ebec69a7b0e5f24bd",
+            "searchComplete": true,
+            "searchedAssignments": 8,
+            "shardId": "qa-shard-0",
+            "status": "PASS",
+            "wholeSpaceSearched": true,
+            "witnesses": [
+              {
+                "assignmentIndex": "6",
+                "energy": "-8",
+                "kind": "ising-v1",
+                "spins": [
+                  -1,
+                  1,
+                  1
+                ],
+                "variableCount": 3
+              },
+              {
+                "assignmentIndex": "2",
+                "energy": "-4",
+                "kind": "ising-v1",
+                "spins": [
+                  -1,
+                  1,
+                  -1
+                ],
+                "variableCount": 3
+              }
+            ]
+          }
+        ]
+      },
+      "checks": {
+        "minimums": [
+          {
+            "mode": "ising",
+            "energy": "-8",
+            "index": "6"
+          }
+        ],
+        "repeat_exact": 10,
+        "records": 1,
+        "source_manifest_verified": true
+      }
+    },
+    {
+      "workload": "AIMO",
+      "scope": "original TypeScript exact solver native response (single complete shard for QUBO/Ising, two partitions each for AIMO QUBO+Ising)",
+      "full_payload_tokens": 5237,
+      "compact_payload_tokens": 1082,
+      "delta_tokens": 4155,
+      "reduction_pct": 79.34,
+      "full_sha256": "9e7c95cc58679dea2bd3289c4dcaed18fd65c3c2648e339db1d83b0472e1beb4",
+      "full_payload": {
+        "results": [
+          {
+            "ok": true,
+            "status": "PASS",
+            "shardId": "qa-shard-0",
+            "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+            "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+            "searchedAssignments": 4,
+            "searchComplete": true,
+            "wholeSpaceSearched": false,
+            "candidates": [
+              {
+                "answer": "{\"kind\":\"qubo-v1\",\"assignmentIndex\":\"6\",\"variableCount\":3,\"energy\":\"-3\",\"bits\":[0,1,1]}",
+                "proof": "Exact qubo-v1 witness: assignment 6 has integer energy -3.",
+                "witness": {
+                  "kind": "qubo-v1",
+                  "assignmentIndex": "6",
+                  "variableCount": 3,
+                  "energy": "-3",
+                  "bits": [
+                    0,
+                    1,
+                    1
+                  ]
+                },
+                "scoreHint": 3,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact QUBO minimum",
+                    "problem": {
+                      "problemId": "golden: exact QUBO minimum",
+                      "statement": "golden: exact QUBO minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "qubo-v1",
+                          "variableCount": 3,
+                          "linear": [
+                            {
+                              "i": 0,
+                              "weight": -3
+                            },
+                            {
+                              "i": 1,
+                              "weight": -2
+                            },
+                            {
+                              "i": 2,
+                              "weight": 5
+                            }
+                          ],
+                          "quadratic": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 4
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -6
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                    "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+                    "encoding": {
+                      "kind": "qubo-v1",
+                      "variableCount": 3,
+                      "linear": [
+                        {
+                          "i": 0,
+                          "weight": -3
+                        },
+                        {
+                          "i": 1,
+                          "weight": -2
+                        },
+                        {
+                          "i": 2,
+                          "weight": 5
+                        }
+                      ],
+                      "quadratic": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 4
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -6
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "qubo-v1",
+                      "assignmentIndex": "6",
+                      "variableCount": 3,
+                      "energy": "-3",
+                      "bits": [
+                        0,
+                        1,
+                        1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                      "encodingHash": "950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "6"
+                }
+              },
+              {
+                "answer": "{\"kind\":\"qubo-v1\",\"assignmentIndex\":\"2\",\"variableCount\":3,\"energy\":\"-2\",\"bits\":[0,1,0]}",
+                "proof": "Exact qubo-v1 witness: assignment 2 has integer energy -2.",
+                "witness": {
+                  "kind": "qubo-v1",
+                  "assignmentIndex": "2",
+                  "variableCount": 3,
+                  "energy": "-2",
+                  "bits": [
+                    0,
+                    1,
+                    0
+                  ]
+                },
+                "scoreHint": 2,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact QUBO minimum",
+                    "problem": {
+                      "problemId": "golden: exact QUBO minimum",
+                      "statement": "golden: exact QUBO minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "qubo-v1",
+                          "variableCount": 3,
+                          "linear": [
+                            {
+                              "i": 0,
+                              "weight": -3
+                            },
+                            {
+                              "i": 1,
+                              "weight": -2
+                            },
+                            {
+                              "i": 2,
+                              "weight": 5
+                            }
+                          ],
+                          "quadratic": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 4
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -6
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                    "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+                    "encoding": {
+                      "kind": "qubo-v1",
+                      "variableCount": 3,
+                      "linear": [
+                        {
+                          "i": 0,
+                          "weight": -3
+                        },
+                        {
+                          "i": 1,
+                          "weight": -2
+                        },
+                        {
+                          "i": 2,
+                          "weight": 5
+                        }
+                      ],
+                      "quadratic": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 4
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -6
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "qubo-v1",
+                      "assignmentIndex": "2",
+                      "variableCount": 3,
+                      "energy": "-2",
+                      "bits": [
+                        0,
+                        1,
+                        0
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                      "encodingHash": "950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "2"
+                }
+              }
+            ],
+            "replayHash": "sha256:c324600c17d420345cc7737b4d9a5fea666191eb5d957ad8e30c9f5995c2571c",
+            "nextAction": "This shard exhausted its own partition only. Combine all 2 shards and take the minimum across them before claiming a global optimum."
+          },
+          {
+            "ok": true,
+            "status": "PASS",
+            "shardId": "qa-shard-1",
+            "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+            "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+            "searchedAssignments": 4,
+            "searchComplete": true,
+            "wholeSpaceSearched": false,
+            "candidates": [
+              {
+                "answer": "{\"kind\":\"qubo-v1\",\"assignmentIndex\":\"1\",\"variableCount\":3,\"energy\":\"-3\",\"bits\":[1,0,0]}",
+                "proof": "Exact qubo-v1 witness: assignment 1 has integer energy -3.",
+                "witness": {
+                  "kind": "qubo-v1",
+                  "assignmentIndex": "1",
+                  "variableCount": 3,
+                  "energy": "-3",
+                  "bits": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "scoreHint": 3,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact QUBO minimum",
+                    "problem": {
+                      "problemId": "golden: exact QUBO minimum",
+                      "statement": "golden: exact QUBO minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "qubo-v1",
+                          "variableCount": 3,
+                          "linear": [
+                            {
+                              "i": 0,
+                              "weight": -3
+                            },
+                            {
+                              "i": 1,
+                              "weight": -2
+                            },
+                            {
+                              "i": 2,
+                              "weight": 5
+                            }
+                          ],
+                          "quadratic": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 4
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -6
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                    "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+                    "encoding": {
+                      "kind": "qubo-v1",
+                      "variableCount": 3,
+                      "linear": [
+                        {
+                          "i": 0,
+                          "weight": -3
+                        },
+                        {
+                          "i": 1,
+                          "weight": -2
+                        },
+                        {
+                          "i": 2,
+                          "weight": 5
+                        }
+                      ],
+                      "quadratic": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 4
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -6
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "qubo-v1",
+                      "assignmentIndex": "1",
+                      "variableCount": 3,
+                      "energy": "-3",
+                      "bits": [
+                        1,
+                        0,
+                        0
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                      "encodingHash": "950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "1"
+                }
+              },
+              {
+                "answer": "{\"kind\":\"qubo-v1\",\"assignmentIndex\":\"7\",\"variableCount\":3,\"energy\":\"-2\",\"bits\":[1,1,1]}",
+                "proof": "Exact qubo-v1 witness: assignment 7 has integer energy -2.",
+                "witness": {
+                  "kind": "qubo-v1",
+                  "assignmentIndex": "7",
+                  "variableCount": 3,
+                  "energy": "-2",
+                  "bits": [
+                    1,
+                    1,
+                    1
+                  ]
+                },
+                "scoreHint": 2,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact QUBO minimum",
+                    "problem": {
+                      "problemId": "golden: exact QUBO minimum",
+                      "statement": "golden: exact QUBO minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "qubo-v1",
+                          "variableCount": 3,
+                          "linear": [
+                            {
+                              "i": 0,
+                              "weight": -3
+                            },
+                            {
+                              "i": 1,
+                              "weight": -2
+                            },
+                            {
+                              "i": 2,
+                              "weight": 5
+                            }
+                          ],
+                          "quadratic": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 4
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -6
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                    "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+                    "encoding": {
+                      "kind": "qubo-v1",
+                      "variableCount": 3,
+                      "linear": [
+                        {
+                          "i": 0,
+                          "weight": -3
+                        },
+                        {
+                          "i": 1,
+                          "weight": -2
+                        },
+                        {
+                          "i": 2,
+                          "weight": 5
+                        }
+                      ],
+                      "quadratic": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 4
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -6
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "qubo-v1",
+                      "assignmentIndex": "7",
+                      "variableCount": 3,
+                      "energy": "-2",
+                      "bits": [
+                        1,
+                        1,
+                        1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+                      "encodingHash": "950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "7"
+                }
+              }
+            ],
+            "replayHash": "sha256:1b405efcbf7f4f04d3409c0227478bc75dc5e5c00c9be96453c3dd77131c4608",
+            "nextAction": "This shard exhausted its own partition only. Combine all 2 shards and take the minimum across them before claiming a global optimum."
+          },
+          {
+            "ok": true,
+            "status": "PASS",
+            "shardId": "qa-shard-0",
+            "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+            "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+            "searchedAssignments": 4,
+            "searchComplete": true,
+            "wholeSpaceSearched": false,
+            "candidates": [
+              {
+                "answer": "{\"kind\":\"ising-v1\",\"assignmentIndex\":\"6\",\"variableCount\":3,\"energy\":\"-8\",\"spins\":[-1,1,1]}",
+                "proof": "Exact ising-v1 witness: assignment 6 has integer energy -8.",
+                "witness": {
+                  "kind": "ising-v1",
+                  "assignmentIndex": "6",
+                  "variableCount": 3,
+                  "energy": "-8",
+                  "spins": [
+                    -1,
+                    1,
+                    1
+                  ]
+                },
+                "scoreHint": 8,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact Ising minimum",
+                    "problem": {
+                      "problemId": "golden: exact Ising minimum",
+                      "statement": "golden: exact Ising minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "ising-v1",
+                          "variableCount": 3,
+                          "h": [
+                            {
+                              "i": 0,
+                              "weight": 2
+                            },
+                            {
+                              "i": 1,
+                              "weight": -1
+                            }
+                          ],
+                          "j": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 3
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -2
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                    "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+                    "encoding": {
+                      "kind": "ising-v1",
+                      "variableCount": 3,
+                      "h": [
+                        {
+                          "i": 0,
+                          "weight": 2
+                        },
+                        {
+                          "i": 1,
+                          "weight": -1
+                        }
+                      ],
+                      "j": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 3
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -2
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "ising-v1",
+                      "assignmentIndex": "6",
+                      "variableCount": 3,
+                      "energy": "-8",
+                      "spins": [
+                        -1,
+                        1,
+                        1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                      "encodingHash": "9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "6"
+                }
+              },
+              {
+                "answer": "{\"kind\":\"ising-v1\",\"assignmentIndex\":\"2\",\"variableCount\":3,\"energy\":\"-4\",\"spins\":[-1,1,-1]}",
+                "proof": "Exact ising-v1 witness: assignment 2 has integer energy -4.",
+                "witness": {
+                  "kind": "ising-v1",
+                  "assignmentIndex": "2",
+                  "variableCount": 3,
+                  "energy": "-4",
+                  "spins": [
+                    -1,
+                    1,
+                    -1
+                  ]
+                },
+                "scoreHint": 4,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact Ising minimum",
+                    "problem": {
+                      "problemId": "golden: exact Ising minimum",
+                      "statement": "golden: exact Ising minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "ising-v1",
+                          "variableCount": 3,
+                          "h": [
+                            {
+                              "i": 0,
+                              "weight": 2
+                            },
+                            {
+                              "i": 1,
+                              "weight": -1
+                            }
+                          ],
+                          "j": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 3
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -2
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                    "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+                    "encoding": {
+                      "kind": "ising-v1",
+                      "variableCount": 3,
+                      "h": [
+                        {
+                          "i": 0,
+                          "weight": 2
+                        },
+                        {
+                          "i": 1,
+                          "weight": -1
+                        }
+                      ],
+                      "j": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 3
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -2
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "ising-v1",
+                      "assignmentIndex": "2",
+                      "variableCount": 3,
+                      "energy": "-4",
+                      "spins": [
+                        -1,
+                        1,
+                        -1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                      "encodingHash": "9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "2"
+                }
+              }
+            ],
+            "replayHash": "sha256:8a5ac88e39413de1f9c1845d08fa3147986cf92833e5666754a82f55ffcfc640",
+            "nextAction": "This shard exhausted its own partition only. Combine all 2 shards and take the minimum across them before claiming a global optimum."
+          },
+          {
+            "ok": true,
+            "status": "PASS",
+            "shardId": "qa-shard-1",
+            "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+            "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+            "searchedAssignments": 4,
+            "searchComplete": true,
+            "wholeSpaceSearched": false,
+            "candidates": [
+              {
+                "answer": "{\"kind\":\"ising-v1\",\"assignmentIndex\":\"1\",\"variableCount\":3,\"energy\":\"-2\",\"spins\":[1,-1,-1]}",
+                "proof": "Exact ising-v1 witness: assignment 1 has integer energy -2.",
+                "witness": {
+                  "kind": "ising-v1",
+                  "assignmentIndex": "1",
+                  "variableCount": 3,
+                  "energy": "-2",
+                  "spins": [
+                    1,
+                    -1,
+                    -1
+                  ]
+                },
+                "scoreHint": 2,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact Ising minimum",
+                    "problem": {
+                      "problemId": "golden: exact Ising minimum",
+                      "statement": "golden: exact Ising minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "ising-v1",
+                          "variableCount": 3,
+                          "h": [
+                            {
+                              "i": 0,
+                              "weight": 2
+                            },
+                            {
+                              "i": 1,
+                              "weight": -1
+                            }
+                          ],
+                          "j": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 3
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -2
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                    "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+                    "encoding": {
+                      "kind": "ising-v1",
+                      "variableCount": 3,
+                      "h": [
+                        {
+                          "i": 0,
+                          "weight": 2
+                        },
+                        {
+                          "i": 1,
+                          "weight": -1
+                        }
+                      ],
+                      "j": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 3
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -2
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "ising-v1",
+                      "assignmentIndex": "1",
+                      "variableCount": 3,
+                      "energy": "-2",
+                      "spins": [
+                        1,
+                        -1,
+                        -1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                      "encodingHash": "9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "1"
+                }
+              },
+              {
+                "answer": "{\"kind\":\"ising-v1\",\"assignmentIndex\":\"5\",\"variableCount\":3,\"energy\":\"2\",\"spins\":[1,-1,1]}",
+                "proof": "Exact ising-v1 witness: assignment 5 has integer energy 2.",
+                "witness": {
+                  "kind": "ising-v1",
+                  "assignmentIndex": "5",
+                  "variableCount": 3,
+                  "energy": "2",
+                  "spins": [
+                    1,
+                    -1,
+                    1
+                  ]
+                },
+                "scoreHint": -2,
+                "verification": {
+                  "kind": "proof-certificate",
+                  "endpoint": "/v1/math/aimo/exact-energy-witness",
+                  "payload": {
+                    "schemaVersion": "dsg-aimo-exact-energy-v1",
+                    "problemId": "golden: exact Ising minimum",
+                    "problem": {
+                      "problemId": "golden: exact Ising minimum",
+                      "statement": "golden: exact Ising minimum",
+                      "constraints": {
+                        "aimoEncoding": {
+                          "kind": "ising-v1",
+                          "variableCount": 3,
+                          "h": [
+                            {
+                              "i": 0,
+                              "weight": 2
+                            },
+                            {
+                              "i": 1,
+                              "weight": -1
+                            }
+                          ],
+                          "j": [
+                            {
+                              "i": 0,
+                              "j": 1,
+                              "weight": 3
+                            },
+                            {
+                              "i": 1,
+                              "j": 2,
+                              "weight": -2
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                    "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+                    "encoding": {
+                      "kind": "ising-v1",
+                      "variableCount": 3,
+                      "h": [
+                        {
+                          "i": 0,
+                          "weight": 2
+                        },
+                        {
+                          "i": 1,
+                          "weight": -1
+                        }
+                      ],
+                      "j": [
+                        {
+                          "i": 0,
+                          "j": 1,
+                          "weight": 3
+                        },
+                        {
+                          "i": 1,
+                          "j": 2,
+                          "weight": -2
+                        }
+                      ]
+                    },
+                    "witness": {
+                      "kind": "ising-v1",
+                      "assignmentIndex": "5",
+                      "variableCount": 3,
+                      "energy": "2",
+                      "spins": [
+                        1,
+                        -1,
+                        1
+                      ]
+                    },
+                    "proveOptimality": true,
+                    "interop": {
+                      "hashAlgorithm": "sha256-canonical-json-ascii-v1",
+                      "problemHash": "e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+                      "encodingHash": "9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1"
+                    }
+                  }
+                },
+                "metadata": {
+                  "search": "deterministic-exact-sharded-enumeration",
+                  "objective": "min",
+                  "assignmentIndex": "5"
+                }
+              }
+            ],
+            "replayHash": "sha256:6b96ef437c07a033533020f1dd89d9b022d979ce35ec5bf3f38edf74862df240",
+            "nextAction": "This shard exhausted its own partition only. Combine all 2 shards and take the minimum across them before claiming a global optimum."
+          }
+        ]
+      },
+      "compact_payload": {
+        "full_sha256": "9e7c95cc58679dea2bd3289c4dcaed18fd65c3c2648e339db1d83b0472e1beb4",
+        "results": [
+          {
+            "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+            "nextAction": "This shard exhausted its own partition only. Combine all 2 shards and take the minimum across them before claiming a global optimum.",
+            "ok": true,
+            "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+            "replayHash": "sha256:c324600c17d420345cc7737b4d9a5fea666191eb5d957ad8e30c9f5995c2571c",
+            "searchComplete": true,
+            "searchedAssignments": 4,
+            "shardId": "qa-shard-0",
+            "status": "PASS",
+            "wholeSpaceSearched": false,
+            "witnesses": [
+              {
+                "assignmentIndex": "6",
+                "bits": [
+                  0,
+                  1,
+                  1
+                ],
+                "energy": "-3",
+                "kind": "qubo-v1",
+                "variableCount": 3
+              },
+              {
+                "assignmentIndex": "2",
+                "bits": [
+                  0,
+                  1,
+                  0
+                ],
+                "energy": "-2",
+                "kind": "qubo-v1",
+                "variableCount": 3
+              }
+            ]
+          },
+          {
+            "encodingHash": "sha256:950dafa54129efb070da9b3dac4a15f3f3ba62414ad8522241df64f7473d9de4",
+            "nextAction": "This shard exhausted its own partition only. Combine all 2 shards and take the minimum across them before claiming a global optimum.",
+            "ok": true,
+            "problemHash": "sha256:e00c75d6cb1765993f1a0dbdbcaad839cd3e10117fde13f335fcfc9892248744",
+            "replayHash": "sha256:1b405efcbf7f4f04d3409c0227478bc75dc5e5c00c9be96453c3dd77131c4608",
+            "searchComplete": true,
+            "searchedAssignments": 4,
+            "shardId": "qa-shard-1",
+            "status": "PASS",
+            "wholeSpaceSearched": false,
+            "witnesses": [
+              {
+                "assignmentIndex": "1",
+                "bits": [
+                  1,
+                  0,
+                  0
+                ],
+                "energy": "-3",
+                "kind": "qubo-v1",
+                "variableCount": 3
+              },
+              {
+                "assignmentIndex": "7",
+                "bits": [
+                  1,
+                  1,
+                  1
+                ],
+                "energy": "-2",
+                "kind": "qubo-v1",
+                "variableCount": 3
+              }
+            ]
+          },
+          {
+            "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+            "nextAction": "This shard exhausted its own partition only. Combine all 2 shards and take the minimum across them before claiming a global optimum.",
+            "ok": true,
+            "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+            "replayHash": "sha256:8a5ac88e39413de1f9c1845d08fa3147986cf92833e5666754a82f55ffcfc640",
+            "searchComplete": true,
+            "searchedAssignments": 4,
+            "shardId": "qa-shard-0",
+            "status": "PASS",
+            "wholeSpaceSearched": false,
+            "witnesses": [
+              {
+                "assignmentIndex": "6",
+                "energy": "-8",
+                "kind": "ising-v1",
+                "spins": [
+                  -1,
+                  1,
+                  1
+                ],
+                "variableCount": 3
+              },
+              {
+                "assignmentIndex": "2",
+                "energy": "-4",
+                "kind": "ising-v1",
+                "spins": [
+                  -1,
+                  1,
+                  -1
+                ],
+                "variableCount": 3
+              }
+            ]
+          },
+          {
+            "encodingHash": "sha256:9007a95c26971c62f15eb3ba58e8ed8b8966e72051a119f8c5363af2fc1572b1",
+            "nextAction": "This shard exhausted its own partition only. Combine all 2 shards and take the minimum across them before claiming a global optimum.",
+            "ok": true,
+            "problemHash": "sha256:e723a41009813c28fa2d4a69026f2f295ed485b7a7a9bdba640bb45e97d86814",
+            "replayHash": "sha256:6b96ef437c07a033533020f1dd89d9b022d979ce35ec5bf3f38edf74862df240",
+            "searchComplete": true,
+            "searchedAssignments": 4,
+            "shardId": "qa-shard-1",
+            "status": "PASS",
+            "wholeSpaceSearched": false,
+            "witnesses": [
+              {
+                "assignmentIndex": "1",
+                "energy": "-2",
+                "kind": "ising-v1",
+                "spins": [
+                  1,
+                  -1,
+                  -1
+                ],
+                "variableCount": 3
+              },
+              {
+                "assignmentIndex": "5",
+                "energy": "2",
+                "kind": "ising-v1",
+                "spins": [
+                  1,
+                  -1,
+                  1
+                ],
+                "variableCount": 3
+              }
+            ]
+          }
+        ]
+      },
+      "checks": {
+        "minimums": [
+          {
+            "mode": "qubo",
+            "energy": "-3",
+            "index": "1"
+          },
+          {
+            "mode": "ising",
+            "energy": "-8",
+            "index": "6"
+          }
+        ],
+        "repeat_exact": 40,
+        "records": 4,
+        "source_manifest_verified": true
+      }
+    },
+    {
+      "workload": "Z3",
+      "scope": "original libz3 runner result already compact; digest has overhead, retained explicitly",
+      "full_payload_tokens": 67,
+      "compact_payload_tokens": 90,
+      "delta_tokens": -23,
+      "reduction_pct": -34.33,
+      "full_sha256": "afcf66828b9c5e0a130323ffbf9ea7726f0d134a72105d208ae0ca08da5822dd",
+      "full_payload": {
+        "positive_control": "sat",
+        "production_authority": false,
+        "smt_adapter": "QF_Bool to QF_UF; all assertions unchanged",
+        "solver": "libz3",
+        "source_queries": [
+          "unsat",
+          "unsat",
+          "unsat",
+          "unsat",
+          "unsat"
+        ],
+        "z3_version": "4.13.3.0"
+      },
+      "compact_payload": {
+        "full_sha256": "afcf66828b9c5e0a130323ffbf9ea7726f0d134a72105d208ae0ca08da5822dd",
+        "positive_control": "sat",
+        "production_authority": false,
+        "solver": "libz3",
+        "source_queries": [
+          "unsat",
+          "unsat",
+          "unsat",
+          "unsat",
+          "unsat"
+        ],
+        "z3_version": "4.13.3.0"
+      },
+      "checks": {
+        "repeat_exact": 10,
+        "source_queries": [
+          "unsat",
+          "unsat",
+          "unsat",
+          "unsat",
+          "unsat"
+        ],
+        "positive_control": "sat"
+      }
+    }
+  ],
+  "smt2_input_experiment": {
+    "workload": "SMT2 input-context experiment",
+    "scope": "raw original SMT2 source text vs digest reference, with exact local retrieval; solver still receives full source and same adapter; not output or API billing saving",
+    "full_payload_tokens": 355,
+    "compact_payload_tokens": 57,
+    "delta_tokens": 298,
+    "reduction_pct": 83.94,
+    "source_sha256": "719ad770f89cff7b6c5bd81cb366f64515b7ce2b281a7cc5a2f67ff38daaeca8",
+    "reference": {
+      "byte_length": 1576,
+      "local_resolution_required": true,
+      "smt2_sha256": "719ad770f89cff7b6c5bd81cb366f64515b7ce2b281a7cc5a2f67ff38daaeca8"
+    },
+    "checks": {
+      "local_readback_exact": true,
+      "real_z3_run": [
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat",
+        "unsat"
+      ],
+      "positive_control": "sat"
+    }
+  },
+  "owner_attested_private_physics_summary": {
+    "scope": "Executed privately on a bounded synthetic grid-world fixture. Aggregate counts only; private source, input and full receipt excluded. Not independently reproducible from this public record.",
+    "full_payload_tokens": 906,
+    "compact_payload_tokens": 557,
+    "reduction_pct": 38.52,
+    "checks": {
+      "repeat_exact": 10,
+      "candidate_count_before": 3,
+      "candidate_count_after": 1,
+      "multistep_status": "VERIFIED",
+      "z3_optimality": "PROVED",
+      "post_verification": "PASS",
+      "authority": "FILTER_ONLY"
+    },
+    "filter_experiment": {
+      "scope": "separate actual candidate filtering; baseline and bounded payload include same context, no LLM API call",
+      "full_candidate_prompt_tokens": 286,
+      "bounded_candidate_prompt_tokens": 204,
+      "reduction_pct": 28.67,
+      "raw_candidates": 3,
+      "survivors": 1
+    }
+  },
+  "aggregation": {
+    "public_only": {
+      "full": 7881,
+      "compact": 1725,
+      "adaptive": 1702,
+      "exact_repeats": 70,
+      "reduction_pct": 78.11,
+      "adaptive_reduction_pct": 78.4
+    },
+    "including_private_attestation": {
+      "full": 8787,
+      "compact": 2282,
+      "adaptive": 2259,
+      "exact_repeats": 80,
+      "reduction_pct": 74.03,
+      "adaptive_reduction_pct": 74.29
+    }
+  },
+  "limits": [
+    "AIMO includes four shard responses of the same QUBO/Ising solver family; not a separate algorithm family.",
+    "SMT2 input comparison and physics candidate filtering are separate, not added into output totals.",
+    "Digest references require a local full-record resolver; a hash alone cannot reconstruct the record.",
+    "Local repeat tests are not third-party validation, actual provider token spend, kernel acceleration or production readiness. Projection is experimental, not a default SDK feature."
+  ]
+}
