@@ -4,6 +4,21 @@
 
 </div>
 
+## Latest CMR research evidence · 29 Dec 2026
+
+**CMR is a separate product from DSG ONE.** A runtime for verifiable computation, compact agent evidence, deterministic replay and checkpoint recovery.
+
+- **82.01% fewer payload tokens** (35,027 → 6,303): three synthetic R4 jobs, 30/30 exact replays; local tokenizer, not API billing.
+- **78.11% fewer public multi-solver output payload tokens** (7,881 → 1,725): 70/70 exact repeats; QUBO, Ising, AIMO and Z3. Z3 alone can grow; use the smaller representation when appropriate.
+- **World State R3:** owner-recorded signed-in Browser → Signed Receipt PASS on Preview V12; 100 objects, 6 frames, Delta 150/600 calculations (75% fewer); one elapsed-time run 1,216.13 → 714.86 ms. Process crash/resume passed in that fixture. No external-customer E2E or Production readiness claim.
+- **Still open:** Remote Commander live cross-machine E2E, same-checkpoint dual-chain live readback, actual AWS cost per Job, broader tenant isolation and BP12 completeness.
+
+[Published Zenodo research DOI](https://doi.org/10.5281/zenodo.25732511) · [Latest evidence and truth boundaries](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/blob/1f8053cb664963813c98229eaf0217b0e76075fc/evidence/CMR-PUBLIC-CAPABILITY-UPDATE-2026-12-29.md) · [R4 benchmark](evidence/CMR-CROSS-JOB-BENCHMARK-2026-12-27.json) · [Public solver evidence](evidence/CMR-MULTI-SOLVER-TOKEN-PUBLIC-2026-12-28.md)
+
+**Try it yourself:** download the original public capsules below, inspect and run the local verification in isolation, and report both successes and mismatches. Private Master PNG3D, readers and formulas are not distributed. Study and noncommercial research under the applicable license; commercial use requires written agreement.
+
+---
+
 # DSG CMR · Build a runnable capability from a PNG
 
 **One PNG. One runnable capability. Decode it, verify it, and run it locally.**  
