@@ -10,7 +10,7 @@
 
 ### Clark Free · R4 token benchmark · 30 Dec 2026
 
-[Fresh evidence and harness](evidence/CMR-CROSS-JOB-INDEPENDENT-REPRO-2026-12-30.json) · [Original payloads](evidence/CMR-CROSS-JOB-BENCHMARK-2026-12-27.json)
+[**Live run report · รายงานผลรันสดและวิธีตรวจซ้ำ**](evidence/Clark-R4-Live-Run-2026-12-30.md) · [Fresh evidence and harness](evidence/CMR-CROSS-JOB-INDEPENDENT-REPRO-2026-12-30.json) · [Original payloads](evidence/CMR-CROSS-JOB-BENCHMARK-2026-12-27.json)
 
 | R4 test | Full tokens | Compact tokens | Reduction |
 |---|---:|---:|---:|
