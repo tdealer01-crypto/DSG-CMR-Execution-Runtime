@@ -4,9 +4,21 @@
 
 </div>
 
-## Latest CMR research evidence · 29 Dec 2026
+## Latest CMR research evidence · 30 Dec 2026
 
 **CMR is a separate product from DSG ONE.** A runtime for verifiable computation, compact agent evidence, deterministic replay and checkpoint recovery.
+
+### Clark public SDK replay · 30 Dec 2026
+
+[Clark-CMR.json — raw commands and results](evidence/Clark-CMR.json) · [Tested revision](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/tree/3c1af906a69da290ff10786b7b20f4dbe23a91c1)
+
+Clark ran three synthetic R3/R4 jobs in a local CPU sandbox. All **30/30 explicit replays** matched their original receipts. The 30 separate run calls produced 3 computations and 27 cache hits. Changing the R4 worker from 137 to 138 changed both the job ID and output hash.
+
+**ผลทดสอบ Clark** อ่านผลเดิมตรงกัน 30/30 ครั้งจาก 3 งาน การทดสอบนี้วัดขนาดข้อมูลเป็นไบต์ จึงยังไม่ยืนยันอัตราลดโทเคนด้านล่างหรือต้นทุน API จริง
+
+Evidence SHA-256 `7501bd6f55f5f06dd356b5c51590ce42f2fe30b2f78068b247a2766d5f786066`
+
+### Earlier benchmarks and Preview results · 29 Dec 2026
 
 - **82.01% fewer payload tokens** (35,027 → 6,303): three synthetic R4 jobs, 30/30 exact replays; local tokenizer, not API billing.
 - **78.11% fewer public multi-solver output payload tokens** (7,881 → 1,725): 70/70 exact repeats; QUBO, Ising, AIMO and Z3. Z3 alone can grow; use the smaller representation when appropriate.
