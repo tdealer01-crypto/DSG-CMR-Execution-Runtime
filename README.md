@@ -8,6 +8,23 @@
 
 **CMR is a separate product from DSG ONE.** A runtime for verifiable computation, compact agent evidence, deterministic replay and checkpoint recovery.
 
+### Clark Free · R4 token benchmark · 30 Dec 2026
+
+[Fresh evidence and harness](evidence/CMR-CROSS-JOB-INDEPENDENT-REPRO-2026-12-30.json) · [Original payloads](evidence/CMR-CROSS-JOB-BENCHMARK-2026-12-27.json)
+
+| R4 test | Full tokens | Compact tokens | Reduction |
+|---|---:|---:|---:|
+| Archived strings, recounted | 35,027 | 6,303 | 82.00531% (82.01%) |
+| Fresh Clark Free run | 35,022 | 6,303 | 82.00274% (82.00%) |
+
+We counted each payload separately with `tiktoken 0.12.0` / `o200k_base` and calculated `100 × (1 − total compact / total full)`. Each of the 33 calls used a fresh Node process over MCP stdio with a shared local cache. R4 worker/scale pairs were A = 137/7, B = 138/7 and C = 137/8. Order: `ABC` then `ABCCBA` × 5.
+
+Three cold calls executed the kernel once each. All **30/30 cache hits** returned the same records without rerunning the kernel. All 33 records and compact strings matched the archive. Timing fields changed the full total by five tokens. The compact format is a prototype projection. These counts measure synthetic payloads only, with no API billing or production measurement.
+
+**ผลตรวจซ้ำ** นับข้อมูลเดิมได้ 82.01% ส่วนการรันใหม่ได้ 82.00% เมื่อปัดสองตำแหน่ง ข้อมูลเวลาทำให้จำนวนโทเคนต่างกัน 5 โทเคน ผลทั้ง 33 รายการตรงกับชุดเดิม ตัวเลขนี้ใช้กับขนาดข้อความของชุดทดสอบนี้เท่านั้น
+
+JSON SHA-256 `d71642806bc55ade337bede3d74e2185ef2418f27d0f8c5aff5cff4ec499ca04`
+
 ### Clark public SDK replay · 30 Dec 2026
 
 [Clark-CMR.json — raw commands and results](evidence/Clark-CMR.json) · [Tested revision](https://github.com/tdealer01-crypto/DSG-CMR-Execution-Runtime/tree/3c1af906a69da290ff10786b7b20f4dbe23a91c1)
